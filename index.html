@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Akbar Baghirov — 1st-year Computer Engineering student at ADA University, National ROV Champion, Embedded Systems &amp; Competitive Programming Developer. SITE 1101 Individual Project 04.">
+  <title>Akbar Baghirov | Embedded Systems, Subsea ROVs &amp; Computer Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="./index.html" aria-label="Akbar Baghirov Home">
+        <span class="brand-mark">AB</span>
+        <span>
+          Akbar Baghirov
+          <span class="brand-sub">ADA-CE // SITE-1101</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a class="nav-link active" href="./index.html">Home</a></li>
+          <li><a class="nav-link" href="./about.html">About &amp; ROV Mission</a></li>
+          <li><a class="nav-link" href="./projects.html">Projects</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="icon-btn" href="https://github.com/akbarbagirov" target="_blank" rel="noopener noreferrer" aria-label="Akbar Baghirov GitHub Repository">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+        <button class="icon-btn" type="button" data-open-contact aria-label="Open contact handles">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+          </svg>
+          <span class="btn-contact-label">Handles</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="telemetry-strip">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>BAKU, AZ (ORIGIN: GANJA) // ADA UNIVERSITY B.S. CE // <span id="utc-clock">UTC SYNC</span></span>
+          </div>
+
+          <h1 class="hero-title">
+            Akbar Baghirov
+            <span class="hero-native">Əkbər Bağırov // Embedded Systems &amp; Robotics</span>
+          </h1>
+
+          <p class="hero-role">
+            Computer Engineering Student @ ADA University &middot; National ROV Champion &middot; C++ Competitive Programmer
+          </p>
+
+          <p class="hero-bio">
+            I design underwater vehicles, bare-metal firmware, custom PCBs, and algorithmic software from first principles. My builds range from register-level STM32F103C8T6 and ESP8266 MAVLink flight controllers to KiCad 9 20A 3-phase ESCs, 365nm UV-LED fluorescence oil-spill masking on ArduSub ROVs, and C++20 graph/DP pipelines for RFO and ICPC Team <code class="mono text-cyan">ADA U 6</code>.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="./about.html#rov-mission">Launch ROV Sonar Resume</a>
+            <a class="btn btn-violet" href="./projects.html">Inspect Projects (SITE 1101 + Builds)</a>
+            <button class="btn btn-ghost" type="button" data-open-contact>Connect / Copy Handles</button>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-box">
+              <div class="metric-val">1st Place</div>
+              <div class="metric-label">Sabahın Alimləri XV &amp; AROVC 2026</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-val">1549 CF</div>
+              <div class="metric-label">93rd Global Div. 2 &middot; RFO Bronze</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-val">USA Finalist</div>
+              <div class="metric-label">VEX IQ World Stage &amp; SAF Winner</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="profile-frame card-hud-corners" aria-label="Candidate Telemetry Profile">
+          <div class="profile-frame-header">
+            <span>NODE: AKBAR_BAGHIROV_01</span>
+            <span>SITE 1101 // P04</span>
+          </div>
+          <div class="profile-img-wrap">
+            <img
+              src="./assets/images/profile.jpg"
+              onerror="this.onerror=null;this.src='./assets/images/profile.svg';"
+              alt="Akbar Baghirov — ADA University Computer Engineering Student and Embedded Systems Developer"
+            >
+          </div>
+          <div class="profile-frame-footer">
+            <span>STATUS: ACTIVE @ AREA &amp; ADA U 6</span>
+            <span class="text-cyan">40.4093&deg;N 49.8671&deg;E</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- KEY ACHIEVEMENTS SNAPSHOT -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Verified Telemetry Snapshot</p>
+            <h2 class="section-title">Engineering Milestones &amp; Honors</h2>
+          </div>
+          <a class="btn btn-ghost btn-sm" href="./about.html">Full Dossier &amp; Timeline &rarr;</a>
+        </div>
+
+        <div class="grid-4">
+          <article class="card highlight-card card-hud-corners">
+            <span class="badge badge-cyan">2026 // NATIONAL 1ST</span>
+            <h3>Sabahın Alimləri XV &amp; AROVC Champion</h3>
+            <p>
+              Won 1st Place in Robotics &amp; AI and the Azerbaijan ROV Challenge using a 3-thruster subsea ROV with UV-LED fluorescence masking and OpenCV oil-spill segmentation.
+            </p>
+          </article>
+
+          <article class="card highlight-card card-hud-corners">
+            <span class="badge badge-emerald">2024–2026 // INFORMATICS</span>
+            <h3>RFO Bronze &amp; ICPC Team ADA U 6</h3>
+            <p>
+              Republic Subject Olympiads Bronze Medalist &amp; Finalist, 1549 peak Codeforces rating (93rd global Div. 2), and Azercell Cup C++ mentor.
+            </p>
+          </article>
+
+          <article class="card highlight-card card-hud-corners">
+            <span class="badge badge-violet">2022–2025 // ROBOTICS</span>
+            <h3>VEX IQ World Stage (USA) &amp; SAF</h3>
+            <p>
+              Represented Azerbaijan at the VEX IQ World Championship in the USA; earned SAF 2025 1st Place (Steam'ool), DeepDive Best Team, Build, and Excellence Awards.
+            </p>
+          </article>
+
+          <article class="card highlight-card card-hud-corners">
+            <span class="badge badge-cyan">OPS &amp; HARDWARE LAB</span>
+            <h3>AREA Technical Team &amp; KiCad 9</h3>
+            <p>
+              Manages technical ops and portals (<code class="mono">Texnobaba.az</code>, <code class="mono">crn.robot.org.az</code>, <code class="mono">anbarai.az</code>) at AREA alongside STM32, ESP32, and custom PCB builds.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS PREVIEW -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">SITE 1101 Core + Flagship Hardware</p>
+            <h2 class="section-title">Featured Systems &amp; Coursework</h2>
+          </div>
+          <a class="btn btn-primary btn-sm" href="./projects.html">Explore All 9 Projects &rarr;</a>
+        </div>
+
+        <div class="grid-3">
+          <article class="card project-card">
+            <div class="project-visual">
+              <span class="project-seq-tag">SITE 1101 // P01–P03</span>
+              <img
+                src="./assets/images/project3-robotics.jpg"
+                onerror="this.onerror=null;this.src='./assets/images/project3-robotics.svg';"
+                alt="SITE 1101 Core Curriculum Projects: Digital Logic, Hour of Code, and Robotics"
+              >
+            </div>
+            <div class="project-body">
+              <h3>SITE 1101 Core Sequence (Projects 1–3)</h3>
+              <p>
+                Digital logic gate half-adder architecture (Project 1), Hour of Code community CS outreach (Project 2), and closed-loop sensor-driven autonomous robotics (Project 3).
+              </p>
+              <div class="tag-list">
+                <span class="tech-tag">Boolean Logic</span>
+                <span class="tech-tag">CS Outreach</span>
+                <span class="tech-tag">Sensor Control</span>
+              </div>
+              <div class="project-footer">
+                <span class="mono text-emerald" style="font-size:0.78rem;">CURRICULUM CORE</span>
+                <a class="btn btn-ghost btn-sm" href="./projects.html#site1101-core">View Sequence &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-visual">
+              <span class="project-seq-tag">FLAGSHIP // 1ST PLACE</span>
+              <img
+                src="./assets/images/rov-arovc.jpg"
+                onerror="this.onerror=null;this.src='./assets/images/rov-arovc.svg';"
+                alt="Subsea Oil-Spill Detection AI ROV schematic"
+              >
+            </div>
+            <div class="project-body">
+              <h3>Subsea Oil-Spill Detection AI ROV</h3>
+              <p>
+                Four competition-grade ROVs engineered with 3-thruster surge/pitch/yaw geometry, OpenSCAD frames, Pixhawk/ArduSub, and OpenCV + UV-LED fluorescence masking.
+              </p>
+              <div class="tag-list">
+                <span class="tech-tag">ArduSub</span>
+                <span class="tech-tag">OpenCV</span>
+                <span class="tech-tag">UV-LED 365nm</span>
+              </div>
+              <div class="project-footer">
+                <span class="mono text-cyan" style="font-size:0.78rem;">AROVC + SABAHIN ALIMLERI</span>
+                <a class="btn btn-ghost btn-sm" href="./projects.html#flagship-builds">Inspect Build &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-visual">
+              <span class="project-seq-tag">HARDWARE // KICAD 9</span>
+              <img
+                src="./assets/images/flight-controller-pcb.jpg"
+                onerror="this.onerror=null;this.src='./assets/images/flight-controller-pcb.svg';"
+                alt="Custom MAVLink Flight Controller and KiCad 9 PCBs schematic"
+              >
+            </div>
+            <div class="project-body">
+              <h3>MAVLink Flight Controller &amp; KiCad 9 PCBs</h3>
+              <p>
+                ESP8266 MAVLink controller with iBUS/PPM RF remote, register-level STM32F103C8T6 firmware, Hack Club Fabricate dev board, and a 20A 3-phase brushless ESC.
+              </p>
+              <div class="tag-list">
+                <span class="tech-tag">KiCad 9</span>
+                <span class="tech-tag">STM32F103</span>
+                <span class="tech-tag">MAVLink</span>
+              </div>
+              <div class="project-footer">
+                <span class="mono text-violet" style="font-size:0.78rem;">CUSTOM SILICON/PCB</span>
+                <a class="btn btn-ghost btn-sm" href="./projects.html#flagship-builds">Inspect Build &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE MISSION BANNER -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="card card-hud-corners" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:20px; background: linear-gradient(120deg, rgba(6, 182, 212, 0.10), rgba(139, 92, 246, 0.12));">
+          <div>
+            <p class="section-kicker" style="margin-bottom:4px;">Gamified Engineering Resume (+10% Bonus Module)</p>
+            <h2 style="font-size:1.45rem; margin-bottom:6px;">Pilot the Subsea ROV Sonar Mission</h2>
+            <p class="text-muted" style="max-width:62ch; font-size:0.94rem;">
+              Navigate a top-down 3-thruster ROV across an abyssal telemetry grid, trigger UV-LED sonar waves to scan 6 career beacons, or use the one-click Dossier Override for instant grading.
+            </p>
+          </div>
+          <a class="btn btn-primary" href="./about.html#rov-mission">Start Sonar Scan &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PRIVACY-SAFE CONTACT MODAL -->
+  <div class="modal-backdrop" id="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+    <div class="modal-dialog modal-dialog-sm">
+      <div class="modal-header">
+        <div>
+          <p class="section-kicker" style="margin-bottom:2px;">Direct Channels // Anti-Scrape Mode</p>
+          <h2 id="contact-modal-title" style="font-size:1.35rem;">Verified Profiles &amp; Handles</h2>
+        </div>
+        <button class="modal-close" type="button" data-close-modal aria-label="Close contact dialog">&times;</button>
+      </div>
+      <p class="text-muted" style="font-size:0.9rem; margin-bottom:16px;">
+        Per SITE 1101 privacy guidelines, raw personal email addresses and phone numbers are omitted from public HTML. Connect or copy verified engineering handles below:
+      </p>
+
+      <div class="handle-row">
+        <div class="handle-meta">
+          <span class="handle-label">GITHUB REPOSITORY</span>
+          <span class="handle-value">github.com/akbarbagirov</span>
+        </div>
+        <div style="display:flex; gap:8px;">
+          <button class="btn btn-ghost btn-sm" type="button" data-copy-text="https://github.com/akbarbagirov">Copy</button>
+          <a class="btn btn-primary btn-sm" href="https://github.com/akbarbagirov" target="_blank" rel="noopener noreferrer">Open</a>
+        </div>
+      </div>
+
+      <div class="handle-row">
+        <div class="handle-meta">
+          <span class="handle-label">LINKEDIN PROFILE</span>
+          <span class="handle-value">linkedin.com/in/akbarbagirov</span>
+        </div>
+        <div style="display:flex; gap:8px;">
+          <button class="btn btn-ghost btn-sm" type="button" data-copy-text="https://www.linkedin.com/in/akbarbagirov">Copy</button>
+          <a class="btn btn-violet btn-sm" href="https://www.linkedin.com/in/akbarbagirov" target="_blank" rel="noopener noreferrer">Open</a>
+        </div>
+      </div>
+
+      <div class="handle-row">
+        <div class="handle-meta">
+          <span class="handle-label">CODEFORCES (PEAK 1549)</span>
+          <span class="handle-value">codeforces.com/profile/akbarbagirov</span>
+        </div>
+        <div style="display:flex; gap:8px;">
+          <button class="btn btn-ghost btn-sm" type="button" data-copy-text="https://codeforces.com/profile/akbarbagirov">Copy</button>
+          <a class="btn btn-ghost btn-sm" href="https://codeforces.com/profile/akbarbagirov" target="_blank" rel="noopener noreferrer">Open</a>
+        </div>
+      </div>
+
+      <div class="handle-row" style="margin-bottom:0;">
+        <div class="handle-meta">
+          <span class="handle-label">INSTITUTION &amp; ICPC TEAM</span>
+          <span class="handle-value">ADA University // Team ADA U 6</span>
+        </div>
+        <button class="btn btn-ghost btn-sm" type="button" data-copy-text="Akbar Baghirov — ADA University (ICPC Team ADA U 6)">Copy ID</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-meta">
+        <strong class="text-primary">Akbar Baghirov (Əkbər Bağırov)</strong> &middot; SITE 1101: Principles of Information Systems (Project 04) &middot; ADA University
+      </div>
+      <div class="footer-links">
+        <a class="footer-link" href="https://github.com/akbarbagirov" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+        <a class="footer-link" href="https://www.linkedin.com/in/akbarbagirov" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="footer-link" href="https://codeforces.com/profile/akbarbagirov" target="_blank" rel="noopener noreferrer">Codeforces</a>
+        <button class="footer-link" type="button" data-open-contact>Contact Handles</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
