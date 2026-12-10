@@ -609,7 +609,11 @@
     ctx.strokeStyle = '#06B6D4';
     ctx.lineWidth = 2;
     ctx.beginPath();
-    ctx.roundRect(-16, -13, 32, 26, 6);
+    if (typeof ctx.roundRect === 'function') {
+      ctx.roundRect(-16, -13, 32, 26, 6);
+    } else {
+      ctx.rect(-16, -13, 32, 26);
+    }
     ctx.fill();
     ctx.stroke();
 

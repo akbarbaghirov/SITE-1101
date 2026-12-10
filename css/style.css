@@ -50,6 +50,10 @@ html {
   color-scheme: dark;
 }
 
+[id] {
+  scroll-margin-top: 88px;
+}
+
 body {
   background-color: var(--bg-abyss);
   color: var(--text-primary);
