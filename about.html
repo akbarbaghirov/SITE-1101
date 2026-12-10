@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Akbar Baghirov — Interactive Subsea ROV Sonar Mission Resume, ADA University Computer Engineering Education, AREA Experience, National Awards &amp; Technical Matrix.">
+  <title>About &amp; ROV Sonar Mission | Akbar Baghirov — SITE 1101</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/gamified.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="./index.html" aria-label="Akbar Baghirov Home">
+        <span class="brand-mark">AB</span>
+        <span>
+          Akbar Baghirov
+          <span class="brand-sub">ADA-CE // SITE-1101</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a class="nav-link" href="./index.html">Home</a></li>
+          <li><a class="nav-link active" href="./about.html">About &amp; ROV Mission</a></li>
+          <li><a class="nav-link" href="./projects.html">Projects</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="icon-btn" href="https://github.com/akbarbagirov" target="_blank" rel="noopener noreferrer" aria-label="Akbar Baghirov GitHub Repository">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+        <button class="icon-btn" type="button" data-open-contact aria-label="Open contact handles">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+          </svg>
+          <span class="btn-contact-label">Handles</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- GAMIFIED INTERACTIVE ROV SONAR CONSOLE -->
+    <section id="rov-mission" class="section" style="padding-top: 40px; padding-bottom: 36px;">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 22px;">
+          <div>
+            <p class="section-kicker">Interactive Gamified Resume (+10% Bonus Centerpiece)</p>
+            <h1 class="section-title">Subsea ROV Sonar &amp; Telemetry Mission</h1>
+          </div>
+          <span class="badge badge-violet">3-THRUSTER SURGE / PITCH / YAW SIM</span>
+        </div>
+
+        <div class="mission-shell">
+          <!-- HUD Top Bar with Grader Fail-Safe -->
+          <div class="hud-bar">
+            <div class="hud-stats">
+              <div class="hud-stat">
+                <span class="hud-stat-label">Telemetry XP</span>
+                <div class="hud-xp-wrap">
+                  <span class="hud-stat-val" id="hud-xp-val">0 / 900 XP</span>
+                  <div class="hud-xp-track" aria-hidden="true">
+                    <div class="hud-xp-fill" id="hud-xp-bar"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="hud-stat">
+                <span class="hud-stat-label">Submerged Beacons</span>
+                <span class="hud-stat-val text-emerald" id="hud-beacons-val">0 / 6 LOCKED</span>
+              </div>
+            </div>
+
+            <div class="hud-actions">
+              <button class="btn btn-primary btn-sm" type="button" id="btn-ping-sonar">PING UV-LED SONAR</button>
+              <button class="btn btn-violet btn-sm" type="button" id="btn-unlock-all">UNLOCK ALL TELEMETRY / FULL DOSSIER VIEW</button>
+              <button class="btn btn-ghost btn-sm" type="button" id="btn-reset-mission">Reset</button>
+            </div>
+          </div>
+
+          <!-- Canvas + Hardware Rack -->
+          <div class="mission-grid">
+            <div class="sonar-stage">
+              <div class="sonar-canvas-wrap">
+                <canvas id="rov-canvas" tabindex="0" aria-label="Interactive Subsea ROV Sonar Scanner. Use WASD, Arrow Keys, or click to navigate and SPACE to emit sonar pulse."></canvas>
+                <div class="sonar-overlay-top">
+                  <span class="sonar-pill">SECTOR: CASPIAN_LAB_04</span>
+                  <span class="sonar-pill text-cyan" id="hud-coords">X:400 Y:250 // DEPTH:23.5m</span>
+                </div>
+              </div>
+
+              <div class="sonar-controls">
+                <span class="control-hint">
+                  Steer: <span class="kbd">W</span> <span class="kbd">A</span> <span class="kbd">S</span> <span class="kbd">D</span> / Click Grid &middot; Focus canvas for <span class="kbd">Arrows</span> &amp; <span class="kbd">SPACE</span>
+                </span>
+                <div class="touch-dpad" aria-label="Touch directional controls">
+                  <button class="dpad-btn" type="button" data-dpad="left" aria-label="Move ROV West">&larr;</button>
+                  <button class="dpad-btn" type="button" data-dpad="up" aria-label="Move ROV North">&uarr;</button>
+                  <button class="dpad-btn" type="button" data-dpad="down" aria-label="Move ROV South">&darr;</button>
+                  <button class="dpad-btn" type="button" data-dpad="right" aria-label="Move ROV East">&rarr;</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right HUD Sidebar: ROV Module Schematic + Live Dossier Card -->
+            <aside class="hud-sidebar" aria-label="ROV Hardware Schematic and Active Milestone Dossier">
+              <div class="rov-schematic-box">
+                <div class="rov-schematic-title">
+                  <span>ROV HARDWARE BUS // MODULES</span>
+                  <span class="text-muted">6 SLOTS</span>
+                </div>
+
+                <!-- Live SVG Schematic of ROV Modules that light up on beacon lock -->
+                <svg class="rov-svg-hud" viewBox="0 0 360 118" aria-hidden="true">
+                  <rect x="75" y="22" width="210" height="74" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5"/>
+                  <g id="mod-vex" class="rov-mod-node">
+                    <rect x="90" y="34" width="56" height="22" rx="4" fill="#111827" stroke="#06B6D4" stroke-width="1.5"/>
+                    <text x="118" y="48" fill="#06B6D4" font-family="monospace" font-size="8" text-anchor="middle">PIXHAWK</text>
+                  </g>
+                  <g id="mod-algo" class="rov-mod-node">
+                    <rect x="152" y="34" width="56" height="22" rx="4" fill="#111827" stroke="#10B981" stroke-width="1.5"/>
+                    <text x="180" y="48" fill="#10B981" font-family="monospace" font-size="8" text-anchor="middle">STM32</text>
+                  </g>
+                  <g id="mod-saf" class="rov-mod-node">
+                    <rect x="214" y="34" width="56" height="22" rx="4" fill="#111827" stroke="#38BDF8" stroke-width="1.5"/>
+                    <text x="242" y="48" fill="#38BDF8" font-family="monospace" font-size="8" text-anchor="middle">OPENCV</text>
+                  </g>
+                  <g id="mod-rov" class="rov-mod-node">
+                    <rect x="285" y="40" width="38" height="38" rx="6" fill="#1E1B4B" stroke="#8B5CF6" stroke-width="1.5"/>
+                    <text x="304" y="62" fill="#C4B5FD" font-family="monospace" font-size="8" text-anchor="middle">UV-LED</text>
+                  </g>
+                  <g id="mod-pcb" class="rov-mod-node">
+                    <rect x="90" y="64" width="84" height="22" rx="4" fill="#111827" stroke="#8B5CF6" stroke-width="1.5"/>
+                    <text x="132" y="78" fill="#C4B5FD" font-family="monospace" font-size="8" text-anchor="middle">KICAD 20A ESC</text>
+                  </g>
+                  <g id="mod-area" class="rov-mod-node">
+                    <rect x="182" y="64" width="88" height="22" rx="4" fill="#111827" stroke="#10B981" stroke-width="1.5"/>
+                    <text x="226" y="78" fill="#10B981" font-family="monospace" font-size="8" text-anchor="middle">AREA OPS</text>
+                  </g>
+                  <path d="M 18 59 L 75 59" stroke="#10B981" stroke-width="2" stroke-dasharray="4 3"/>
+                </svg>
+
+                <div class="module-rack" style="margin-top: 10px;">
+                  <div class="module-chip" data-module-chip="mod-rov"><span class="mod-led"></span>UV-LED Array</div>
+                  <div class="module-chip" data-module-chip="mod-vex"><span class="mod-led"></span>Pixhawk Core</div>
+                  <div class="module-chip" data-module-chip="mod-algo"><span class="mod-led"></span>STM32 Co-Proc</div>
+                  <div class="module-chip" data-module-chip="mod-saf"><span class="mod-led"></span>OpenCV Vision</div>
+                  <div class="module-chip" data-module-chip="mod-pcb"><span class="mod-led"></span>KiCad ESC</div>
+                  <div class="module-chip" data-module-chip="mod-area"><span class="mod-led"></span>AREA Ops Mod</div>
+                </div>
+              </div>
+
+              <div class="active-beacon-panel" id="active-beacon-panel" aria-live="polite">
+                <span class="mono text-cyan" id="active-beacon-code" style="font-size:0.72rem;">AWAITING SONAR LOCK // 0 OF 6 BEACONS SCANNED</span>
+                <h3 id="active-beacon-title">Pilot ROV &amp; Emit UV-LED Sonar Pulse</h3>
+                <p id="active-beacon-desc">
+                  Steer with WASD / Arrow Keys or click anywhere in the subsea grid. Trigger SPACE or PING UV-LED SONAR near glowing markers to install hardware modules and unlock career dossiers.
+                </p>
+                <span class="mono text-emerald" id="active-beacon-meta" style="font-size:0.73rem; margin-top:auto;">
+                  TIP: Use "UNLOCK ALL TELEMETRY" above for instant full-dossier grading.
+                </span>
+              </div>
+            </aside>
+          </div>
+        </div>
+
+        <!-- 6 Unlocked Milestone Cards Log -->
+        <div class="beacon-cards-grid" id="beacon-cards-grid" aria-label="Telemetry Beacon Dossiers"></div>
+      </div>
+    </section>
+
+    <!-- STRUCTURED RESUME SECTIONS (ALWAYS READABLE STATIC DOSSIER) -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Complete Candidate Dossier</p>
+            <h2 class="section-title">Education &amp; Experience</h2>
+          </div>
+          <span class="badge badge-cyan">BAKU, AZ (ORIGIN: GANJA)</span>
+        </div>
+
+        <div class="grid-2">
+          <!-- Education -->
+          <div class="card card-hud-corners">
+            <h3 style="margin-bottom: 18px; font-size: 1.25rem;">Education</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-date">SEPT 2026 &ndash; PRESENT // BAKU, AZERBAIJAN</div>
+                <h4 style="font-size: 1.05rem;">ADA University &mdash; School of IT and Engineering</h4>
+                <p class="text-muted" style="font-size: 0.92rem; margin-top: 4px;">
+                  B.S. in Computer Engineering (1st Year). Active competitor on ADA University ICPC competitive programming team (<code class="mono text-cyan">ADA U 6</code>, ICPC Semi-Finalist).
+                </p>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">GRADUATED JUNE 2026 // GANJA, AZERBAIJAN</div>
+                <h4 style="font-size: 1.05rem;">Ganja Physics, Mathematics and Informatics Lyceum</h4>
+                <p class="text-muted" style="font-size: 0.92rem; margin-top: 4px;">
+                  High School Diploma. Specialized focus in informatics olympiads (RFO Bronze Medalist), physics, and applied robotics engineering.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Experience, Mentorship & Volunteering -->
+          <div class="card card-hud-corners">
+            <h3 style="margin-bottom: 18px; font-size: 1.25rem;">Experience, Mentorship &amp; Volunteering</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-date">TECHNICAL TEAM MEMBER // BAKU, AZERBAIJAN</div>
+                <h4 style="font-size: 1.05rem;">Azerbaijan Robotics Engineering Academy (AREA)</h4>
+                <p class="text-muted" style="font-size: 0.92rem; margin-top: 4px;">
+                  Manages technical operations across branches, administers production web portals (<code class="mono">Texnobaba.az</code>, <code class="mono">crn.robot.org.az</code>, <code class="mono">anbarai.az</code>), oversees electronics inventory/sales, international hardware procurement, IT help desk support, and WRO/WRC volunteer coordination (following Instructor Internship &amp; trial teaching at AREA).
+                </p>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">INSTRUCTOR &amp; MENTOR</div>
+                <h4 style="font-size: 1.05rem;">Competitive Programming Instructor (Azercell Cup)</h4>
+                <p class="text-muted" style="font-size: 0.92rem; margin-top: 4px;">
+                  Taught C++, algorithms, and data structures to middle-school students preparing for the Azercell Cup.
+                </p>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-date">DEMONSTRATIONS &amp; CIVIC VOLUNTEERING</div>
+                <h4 style="font-size: 1.05rem;">Ganja STEAM Center, ASAN Xidmət &amp; 3rd CIS Games</h4>
+                <p class="text-muted" style="font-size: 0.92rem; margin-top: 4px;">
+                  Presented custom subsea ROV prototypes directly to the Minister of Education and senior officials at Ganja STEAM Center. Completed ASAN Xidmət Master 1 Volunteering (2nd Ganja Regional Center) and served as an Organizational Volunteer for the 3rd CIS Games Azerbaijan.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AWARDS & HONORS -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Competition Record</p>
+            <h2 class="section-title">Awards, Honors &amp; Credentials</h2>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="badge badge-cyan">2026 // NATIONAL 1ST PLACE</span>
+            <h3 style="margin: 12px 0 8px; font-size: 1.08rem;">"Sabahın Alimləri" XV &amp; AROVC</h3>
+            <p class="text-muted" style="font-size: 0.9rem;">
+              1st Place in Robotics &amp; AI at XV "Sabahın Alimləri" National Competition and 1st Place National Champion at Azerbaijan ROV Challenge (AROVC 2026) for subsea oil-spill detection using UV-LED fluorescence masking.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="badge badge-emerald">2024–2026 // INFORMATICS</span>
+            <h3 style="margin: 12px 0 8px; font-size: 1.08rem;">RFO Bronze &amp; Global Rankings</h3>
+            <p class="text-muted" style="font-size: 0.9rem;">
+              Bronze Medal &amp; Finalist at Republic Subject Olympiads (RFO), 1549 peak Codeforces rating with a 93rd global Div. 2 placement, and ADA University ICPC Semi-Finalist team <code class="mono">ADA U 6</code>.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="badge badge-violet">2022–2025 // INTERNATIONAL &amp; SAF</span>
+            <h3 style="margin: 12px 0 8px; font-size: 1.08rem;">VEX IQ World Stage (USA) &amp; SAF</h3>
+            <p class="text-muted" style="font-size: 0.9rem;">
+              National 2nd Place &amp; Global Finalist representing Azerbaijan in the USA (2022); SAF 2025 1st Place (Steam'ool) &amp; DeepDive Best Team; SAF 2024 Best Engineering Solution; SAF 2023 Build Award; SAF 2022 Excellence Award.
+            </p>
+          </article>
+        </div>
+
+        <div class="card" style="margin-top: 20px;">
+          <h3 style="font-size: 1.05rem; margin-bottom: 12px;">Additional Distinctions &amp; Verified Credentials</h3>
+          <div class="tag-list" style="margin-bottom: 0;">
+            <span class="tech-tag">DevFest Baku 2026 Live Coding Top Finisher</span>
+            <span class="tech-tag">ADA University AI &amp; Data Engineering Top Quiz Performer</span>
+            <span class="tech-tag">ADA AI Challenge 2025 Honor Award</span>
+            <span class="tech-tag">AKTA Cyber Summer School 2025 Graduate</span>
+            <span class="tech-tag">Hack Club Stasis &amp; Half Life Hardware Design</span>
+            <span class="tech-tag">IBM Data Science &amp; AI (Milli Proqram / 4Sİ Akademiyası)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIZED TECHNICAL SKILLS MATRIX -->
+    <section class="section" style="padding-top: 32px;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Technical Stack Matrix</p>
+            <h2 class="section-title">Engineering Capabilities</h2>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="card skill-matrix-card card-hud-corners">
+            <h3><span class="text-cyan mono">[01]</span> Programming &amp; AI</h3>
+            <div class="tag-list">
+              <span class="tech-tag">C</span>
+              <span class="tech-tag">C++ (Competitive &amp; Embedded)</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">OpenCV</span>
+              <span class="tech-tag">YOLO</span>
+              <span class="tech-tag">XGBoost</span>
+              <span class="tech-tag">CatBoost</span>
+              <span class="tech-tag">Flask</span>
+              <span class="tech-tag">Groq Whisper / AI APIs</span>
+              <span class="tech-tag">Java (Minecraft Modding)</span>
+              <span class="tech-tag">HTML5 / CSS3 / JS</span>
+            </div>
+          </div>
+
+          <div class="card skill-matrix-card card-hud-corners">
+            <h3><span class="text-violet mono">[02]</span> Embedded, Robotics &amp; RF</h3>
+            <div class="tag-list">
+              <span class="tech-tag">STM32F103C8T6 (Register-Level)</span>
+              <span class="tech-tag">ST-Link V2</span>
+              <span class="tech-tag">ESP32 / ESP8266</span>
+              <span class="tech-tag">Milk-V Duo S (RISC-V + CSI)</span>
+              <span class="tech-tag">Pixhawk 2.4.8 / ArduSub</span>
+              <span class="tech-tag">MAVLink Protocol</span>
+              <span class="tech-tag">RF (iBUS / PPM)</span>
+              <span class="tech-tag">TB6612FNG / TB6600</span>
+              <span class="tech-tag">NEMA 17 &amp; MG996R</span>
+              <span class="tech-tag">HW-123 IMU</span>
+              <span class="tech-tag">38kHz IR Homing</span>
+            </div>
+          </div>
+
+          <div class="card skill-matrix-card card-hud-corners">
+            <h3><span class="text-emerald mono">[03]</span> PCB Design, CAD &amp; Systems</h3>
+            <div class="tag-list">
+              <span class="tech-tag">KiCad 9 (Multi-Layer PCBs)</span>
+              <span class="tech-tag">20A 3-Phase Brushless ESC</span>
+              <span class="tech-tag">Custom Dev Boards</span>
+              <span class="tech-tag">OpenSCAD (Parametric CAD)</span>
+              <span class="tech-tag">UltiMaker Cura</span>
+              <span class="tech-tag">Pronterface</span>
+              <span class="tech-tag">3D Printing</span>
+              <span class="tech-tag">Linux (Debian 12, Zsh, SSH)</span>
+              <span class="tech-tag">Git &amp; GitHub</span>
+              <span class="tech-tag">VS Code + PlatformIO</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PRIVACY-SAFE CONTACT MODAL -->
+  <div class="modal-backdrop" id="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+    <div class="modal-dialog modal-dialog-sm">
+      <div class="modal-header">
+        <div>
+          <p class="section-kicker" style="margin-bottom:2px;">Direct Channels // Anti-Scrape Mode</p>
+          <h2 id="contact-modal-title" style="font-size:1.35rem;">Verified Profiles &amp; Handles</h2>
+        </div>
+        <button class="modal-close" type="button" data-close-modal aria-label="Close contact dialog">&times;</button>
+      </div>
+      <p class="text-muted" style="font-size:0.9rem; margin-bottom:16px;">
+        Per SITE 1101 privacy guidelines, raw personal email addresses and phone numbers are omitted from public HTML. Connect or copy verified engineering handles below:
+      </p>
+
+      <div class="handle-row">
+        <div class="handle-meta">
+          <span class="handle-label">GITHUB REPOSITORY</span>
+          <span class="handle-value">github.com/akbarbagirov</span>
+        </div>
+        <div style="display:flex; gap:8px;">
+          <button class="btn btn-ghost btn-sm" type="button" data-copy-text="https://github.com/akbarbagirov">Copy</button>
+          <a class="btn btn-primary btn-sm" href="https://github.com/akbarbagirov" target="_blank" rel="noopener noreferrer">Open</a>
+        </div>
+      </div>
+
+      <div class="handle-row">
+        <div class="handle-meta">
+          <span class="handle-label">LINKEDIN PROFILE</span>
+          <span class="handle-value">linkedin.com/in/akbarbagirov</span>
+        </div>
+        <div style="display:flex; gap:8px;">
+          <button class="btn btn-ghost btn-sm" type="button" data-copy-text="https://www.linkedin.com/in/akbarbagirov">Copy</button>
+          <a class="btn btn-violet btn-sm" href="https://www.linkedin.com/in/akbarbagirov" target="_blank" rel="noopener noreferrer">Open</a>
+        </div>
+      </div>
+
+      <div class="handle-row">
+        <div class="handle-meta">
+          <span class="handle-label">CODEFORCES (PEAK 1549)</span>
+          <span class="handle-value">codeforces.com/profile/akbarbagirov</span>
+        </div>
+        <div style="display:flex; gap:8px;">
+          <button class="btn btn-ghost btn-sm" type="button" data-copy-text="https://codeforces.com/profile/akbarbagirov">Copy</button>
+          <a class="btn btn-ghost btn-sm" href="https://codeforces.com/profile/akbarbagirov" target="_blank" rel="noopener noreferrer">Open</a>
+        </div>
+      </div>
+
+      <div class="handle-row" style="margin-bottom:0;">
+        <div class="handle-meta">
+          <span class="handle-label">INSTITUTION &amp; ICPC TEAM</span>
+          <span class="handle-value">ADA University // Team ADA U 6</span>
+        </div>
+        <button class="btn btn-ghost btn-sm" type="button" data-copy-text="Akbar Baghirov — ADA University (ICPC Team ADA U 6)">Copy ID</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-meta">
+        <strong class="text-primary">Akbar Baghirov (Əkbər Bağırov)</strong> &middot; SITE 1101: Principles of Information Systems (Project 04) &middot; ADA University
+      </div>
+      <div class="footer-links">
+        <a class="footer-link" href="https://github.com/akbarbagirov" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+        <a class="footer-link" href="https://www.linkedin.com/in/akbarbagirov" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="footer-link" href="https://codeforces.com/profile/akbarbagirov" target="_blank" rel="noopener noreferrer">Codeforces</a>
+        <button class="footer-link" type="button" data-open-contact>Contact Handles</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+  <script src="./js/rov-mission.js"></script>
+</body>
+</html>
