@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projects by Akbar Baghirov — SITE 1101 Core Projects 1–3 (Digital Logic, Hour of Code, Robotics) plus Subsea Oil-Spill AI ROV, KiCad 9 PCBs, Autonomous Homing Robot, Edge Vision, Java Modding &amp; C++ Algorithms.">
+  <title>Projects | Akbar Baghirov — SITE 1101 &amp; Engineering Showcase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="./index.html" aria-label="Akbar Baghirov Home">
+        <span class="brand-mark">AB</span>
+        <span>
+          Akbar Baghirov
+          <span class="brand-sub">ADA-CE // SITE-1101</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a class="nav-link" href="./index.html">Home</a></li>
+          <li><a class="nav-link" href="./about.html">About &amp; ROV Mission</a></li>
+          <li><a class="nav-link active" href="./projects.html">Projects</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="icon-btn" href="https://github.com/akbarbagirov" target="_blank" rel="noopener noreferrer" aria-label="Akbar Baghirov GitHub Repository">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+        <button class="icon-btn" type="button" data-open-contact aria-label="Open contact handles">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+          </svg>
+          <span class="btn-contact-label">Handles</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section" style="padding-bottom: 24px;">
+      <div class="container">
+        <p class="section-kicker">Systems Archive // Hardware + Firmware + Software</p>
+        <h1 class="section-title" style="margin-bottom: 12px;">Projects &amp; Engineering Builds</h1>
+        <p class="text-muted" style="max-width: 72ch; margin-bottom: 24px;">
+          Organized in curriculum sequence—beginning with the three mandatory <strong class="text-primary">SITE 1101</strong> coursework milestones (Digital Logic, Hour of Code, and Robotics), followed by competition subsea ROVs, custom KiCad 9 PCBs, autonomous ground vehicles, edge vision rigs, Java modding, and C++ algorithmic engineering.
+        </p>
+
+        <!-- Category Filter Bar -->
+        <div class="filter-bar" role="toolbar" aria-label="Filter projects by engineering category">
+          <button class="filter-btn active" type="button" data-filter="all">All (9)</button>
+          <button class="filter-btn" type="button" data-filter="site1101">SITE 1101 Core (3)</button>
+          <button class="filter-btn" type="button" data-filter="robotics">Robotics &amp; ROV</button>
+          <button class="filter-btn" type="button" data-filter="embedded">Embedded &amp; PCBs</button>
+          <button class="filter-btn" type="button" data-filter="ai">AI &amp; Vision</button>
+          <button class="filter-btn" type="button" data-filter="software">Software &amp; Algorithms</button>
+        </div>
+
+        <!-- SECTION A: SITE 1101 CORE COURSE PROJECTS -->
+        <div id="site1101-core" data-project-group>
+          <h2 class="project-group-title">Section A &mdash; SITE 1101 Core Course Projects (Required Curriculum Sequence)</h2>
+          <div class="grid-3">
+            <!-- Project 1 -->
+            <article class="card project-card card-hud-corners" data-category="site1101 embedded">
+              <div class="project-visual">
+                <span class="project-seq-tag">SITE 1101 // PROJECT 01</span>
+                <img
+                  src="./assets/images/project1.jpg"
+                  onerror="this.onerror=null;this.src='./assets/images/project1.svg';"
+                  alt="Project 1: Digital Logic and Hardware Foundations schematic"
+                >
+              </div>
+              <div class="project-body">
+                <h3>Project 1 &mdash; Digital Logic &amp; Hardware Foundations</h3>
+                <p>
+                  Practical exploration of Boolean algebra, XOR/AND logic gate circuits, half-adder carry propagation, binary arithmetic, and low-level computer hardware organization.
+                </p>
+                <div class="tag-list">
+                  <span class="tech-tag">Boolean Algebra</span>
+                  <span class="tech-tag">Logic Gates</span>
+                  <span class="tech-tag">Half-Adder ALU</span>
+                  <span class="tech-tag">Binary Arithmetic</span>
+                </div>
+                <div class="project-footer">
+                  <span class="mono text-cyan" style="font-size:0.74rem;">SLOT: project1.jpg</span>
+                  <button class="btn btn-primary btn-sm" type="button" data-project-id="site-p1">Inspect Specs</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="card project-card card-hud-corners" data-category="site1101 software">
+              <div class="project-visual">
+                <span class="project-seq-tag">SITE 1101 // PROJECT 02</span>
+                <img
+                  src="./assets/images/hour-of-code.jpg"
+                  onerror="this.onerror=null;this.src='./assets/images/hour-of-code.svg';"
+                  alt="Project 2: Hour of Code Community CS Outreach flowchart"
+                >
+              </div>
+              <div class="project-body">
+                <h3>Project 2 &mdash; Hour of Code: Community CS Outreach</h3>
+                <p>
+                  Educational outreach session introducing algorithmic decomposition, iteration loops, conditional logic, and structured debugging to school students.
+                </p>
+                <div class="tag-list">
+                  <span class="tech-tag">Hour of Code</span>
+                  <span class="tech-tag">CS Outreach</span>
+                  <span class="tech-tag">Loops &amp; Logic</span>
+                  <span class="tech-tag">Mentorship</span>
+                </div>
+                <div class="project-footer">
+                  <span class="mono text-violet" style="font-size:0.74rem;">SLOT: hour-of-code.jpg</span>
+                  <button class="btn btn-primary btn-sm" type="button" data-project-id="site-p2">Inspect Specs</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="card project-card card-hud-corners" data-category="site1101 robotics">
+              <div class="project-visual">
+                <span class="project-seq-tag">SITE 1101 // PROJECT 03</span>
+                <img
+                  src="./assets/images/project3-robotics.jpg"
+                  onerror="this.onerror=null;this.src='./assets/images/project3-robotics.svg';"
+                  alt="Project 3: Autonomous Robotics and Sensor Control block diagram"
+                >
+              </div>
+              <div class="project-body">
+                <h3>Project 3 &mdash; Autonomous Robotics &amp; Sensor Control</h3>
+                <p>
+                  Team robotics build implementing closed-loop IR/ultrasonic sensor feedback, deterministic microcontroller state transitions, PWM motor actuation, and autonomous path execution.
+                </p>
+                <div class="tag-list">
+                  <span class="tech-tag">Closed-Loop</span>
+                  <span class="tech-tag">Sensor Fusion</span>
+                  <span class="tech-tag">PWM Actuation</span>
+                  <span class="tech-tag">Autonomous</span>
+                </div>
+                <div class="project-footer">
+                  <span class="mono text-emerald" style="font-size:0.74rem;">SLOT: project3-robotics.jpg</span>
+                  <button class="btn btn-primary btn-sm" type="button" data-project-id="site-p3">Inspect Specs</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- SECTION B: FLAGSHIP ENGINEERING & RESEARCH BUILDS -->
+        <div id="flagship-builds" data-project-group>
+          <h2 class="project-group-title">Section B &mdash; Flagship Engineering, Embedded Hardware &amp; Algorithmic Builds</h2>
+          <div class="grid-3">
+            <!-- 4. Subsea Oil-Spill Detection AI ROV -->
+            <article class="card project-card" data-category="robotics ai">
+              <div class="project-visual">
+                <span class="project-seq-tag">AROVC + SABAHIN ALIMLERI 1ST</span>
+                <img
+                  src="./assets/images/rov-arovc.jpg"
+                  onerror="this.onerror=null;this.src='./assets/images/rov-arovc.svg';"
+                  alt="Subsea Oil-Spill Detection AI ROV schematic"
+                >
+              </div>
+              <div class="project-body">
+                <h3>Subsea Oil-Spill Detection AI ROV</h3>
+                <p>
+                  Built 4 underwater vehicles from scratch with a 3-thruster surge/pitch/yaw layout, OpenSCAD frames, Pixhawk/ArduSub control, and OpenCV + 365nm UV-LED fluorescence oil-spill masking.
+                </p>
+                <div class="tag-list">
+                  <span class="tech-tag">Pixhawk / ArduSub</span>
+                  <span class="tech-tag">MAVLink</span>
+                  <span class="tech-tag">OpenCV</span>
+                  <span class="tech-tag">UV-LED</span>
+                  <span class="tech-tag">OpenSCAD</span>
+                </div>
+                <div class="project-footer">
+                  <span class="mono text-cyan" style="font-size:0.74rem;">SLOT: rov-arovc.jpg</span>
+                  <button class="btn btn-ghost btn-sm" type="button" data-project-id="rov-arovc">Inspect Specs</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 5. Custom MAVLink Flight Controller & KiCad 9 PCBs -->
+            <article class="card project-card" data-category="embedded robotics">
+              <div class="project-visual">
+                <span class="project-seq-tag">KICAD 9 + BARE-METAL</span>
+                <img
+                  src="./assets/images/flight-controller-pcb.jpg"
+                  onerror="this.onerror=null;this.src='./assets/images/flight-controller-pcb.svg';"
+                  alt="Custom MAVLink Flight Controller and KiCad 9 PCBs schematic"
+                >
+              </div>
+              <div class="project-body">
+                <h3>Custom MAVLink FC, RF Remote &amp; KiCad 9 PCBs</h3>
+                <p>
+                  ESP8266 MAVLink flight controller and iBUS/PPM RF remote, register-level STM32F103C8T6 firmware, Hack Club Fabricate dev board, and custom 20A 3-phase brushless ESC PCB.
+                </p>
+                <div class="tag-list">
+                  <span class="tech-tag">STM32F103C8T6</span>
+                  <span class="tech-tag">ESP8266</span>
+                  <span class="tech-tag">KiCad 9</span>
+                  <span class="tech-tag">20A 3-Phase ESC</span>
+                  <span class="tech-tag">iBUS / PPM</span>
+                </div>
+                <div class="project-footer">
+                  <span class="mono text-violet" style="font-size:0.74rem;">SLOT: flight-controller-pcb.jpg</span>
+                  <button class="btn btn-ghost btn-sm" type="button" data-project-id="fc-pcb">Inspect Specs</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 6. Autonomous Homing Mobile Robot -->
+            <article class="card project-card" data-category="robotics embedded">
+              <div class="project-visual">
+                <span class="project-seq-tag">ADA ROBOT CHALLENGE</span>
+                <img
+                  src="./assets/images/autonomous-robot.jpg"
+                  onerror="this.onerror=null;this.src='./assets/images/autonomous-robot.svg';"
+                  alt="Autonomous Homing Mobile Robot wiring and chassis blueprint"
+                >
+              </div>
+              <div class="project-body">
+                <h3>Autonomous Homing Mobile Robot</h3>
+                <p>
+                  Ground rover powered by ESP32 DEVKIT V1, dual TB6612FNG drivers, 4 TT motors, MP1584 buck converter, HW-123 IMU, 38kHz IR target homing, and a 6-part OpenSCAD chassis.
+                </p>
+                <div class="tag-list">
+                  <span class="tech-tag">ESP32 DEVKIT V1</span>
+                  <span class="tech-tag">TB6612FNG</span>
+                  <span class="tech-tag">HW-123 IMU</span>
+                  <span class="tech-tag">38kHz IR</span>
+                  <span class="tech-tag">OpenSCAD</span>
+                </div>
+                <div class="project-footer">
+                  <span class="mono text-emerald" style="font-size:0.74rem;">SLOT: autonomous-robot.jpg</span>
+                  <button class="btn btn-ghost btn-sm" type="button" data-project-id="ada-robot">Inspect Specs</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 7. Edge Computer Vision Pan-Tilt Tracker & AI Discord Assistant -->
+            <article class="card project-card" data-category="ai embedded robotics">
+              <div class="project-visual">
+                <span class="project-seq-tag">RISC-V VISION + WHISPER</span>
+                <img
+                  src="./assets/images/vision-tracker.jpg"
+                  onerror="this.onerror=null;this.src='./assets/images/vision-tracker.svg';"
+                  alt="Edge Computer Vision Pan-Tilt Tracker and AI Discord Bot schematic"
+                >
+              </div>
+              <div class="project-body">
+                <h3>Edge Vision Pan-Tilt Tracker &amp; AI Discord Bot</h3>
+                <p>
+                  Real-time Milk-V Duo S (RISC-V + CSI) + STM32 tracker driving a NEMA 17 stepper (TB6600) and MG996R servo, plus a Python Discord bot using Groq Whisper STT and moderation filters.
+                </p>
+                <div class="tag-list">
+                  <span class="tech-tag">Milk-V Duo S</span>
+                  <span class="tech-tag">STM32</span>
+                  <span class="tech-tag">NEMA 17 / TB6600</span>
+                  <span class="tech-tag">Groq Whisper</span>
+                  <span class="tech-tag">Python</span>
+                </div>
+                <div class="project-footer">
+                  <span class="mono text-cyan" style="font-size:0.74rem;">SLOT: vision-tracker.jpg</span>
+                  <button class="btn btn-ghost btn-sm" type="button" data-project-id="vision-ai">Inspect Specs</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 8. Java Minecraft Modding & Web Engineering -->
+            <article class="card project-card" data-category="software">
+              <div class="project-visual">
+                <span class="project-seq-tag">JAVA MODS + WEB OPS</span>
+                <img
+                  src="./assets/images/java-modding.jpg"
+                  onerror="this.onerror=null;this.src='./assets/images/java-modding.svg';"
+                  alt="Java Minecraft Modding and Web Engineering schematic"
+                >
+              </div>
+              <div class="project-body">
+                <h3>Java Minecraft Modding &amp; Web Engineering</h3>
+                <p>
+                  Custom Java Minecraft mods and kinetic/rail automation architectures (Create &amp; Steam 'n' Rails), alongside web portal administration (<code class="mono">Texnobaba.az</code>, <code class="mono">crn.robot.org.az</code>, <code class="mono">anbarai.az</code>).
+                </p>
+                <div class="tag-list">
+                  <span class="tech-tag">Java</span>
+                  <span class="tech-tag">Create / Steam 'n' Rails</span>
+                  <span class="tech-tag">HTML5/CSS3/JS</span>
+                  <span class="tech-tag">Debian 12</span>
+                </div>
+                <div class="project-footer">
+                  <span class="mono text-violet" style="font-size:0.74rem;">SLOT: java-modding.jpg</span>
+                  <button class="btn btn-ghost btn-sm" type="button" data-project-id="java-web">Inspect Specs</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 9. C++ Algorithmic Engineering -->
+            <article class="card project-card" data-category="software">
+              <div class="project-visual">
+                <span class="project-seq-tag">RFO BRONZE + ICPC ADA U 6</span>
+                <img
+                  src="./assets/images/competitive-programming.jpg"
+                  onerror="this.onerror=null;this.src='./assets/images/competitive-programming.svg';"
+                  alt="C++ Algorithmic Engineering Segment Tree and Telemetry diagram"
+                >
+              </div>
+              <div class="project-body">
+                <h3>C++ Algorithmic Engineering (RFO &amp; ICPC)</h3>
+                <p>
+                  Graph theory, dynamic programming, and segment tree research in C++20—earning RFO Informatics Bronze, 1549 Codeforces rating (93rd global Div. 2), and ADA University ICPC Semi-Finals.
+                </p>
+                <div class="tag-list">
+                  <span class="tech-tag">C++20 STL</span>
+                  <span class="tech-tag">Graph Theory</span>
+                  <span class="tech-tag">Segment Trees</span>
+                  <span class="tech-tag">ICPC ADA U 6</span>
+                </div>
+                <div class="project-footer">
+                  <span class="mono text-emerald" style="font-size:0.74rem;">SLOT: competitive-programming.jpg</span>
+                  <button class="btn btn-ghost btn-sm" type="button" data-project-id="cpp-algo">Inspect Specs</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PROJECT DETAIL MODAL -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="pm-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="badge badge-cyan" id="pm-badge" style="margin-bottom:8px;">PROJECT</span>
+          <h2 id="pm-title" style="font-size:1.45rem;">Project Title</h2>
+          <p class="text-muted" id="pm-subtitle" style="font-size:0.9rem; margin-top:4px;"></p>
+        </div>
+        <button class="modal-close" type="button" data-close-modal aria-label="Close project details">&times;</button>
+      </div>
+
+      <div class="modal-visual">
+        <img id="pm-img" src="./assets/images/project1.svg" alt="Project schematic">
+      </div>
+
+      <p id="pm-summary" style="color: var(--text-secondary); margin-bottom: 12px;"></p>
+      <ul class="spec-list" id="pm-specs"></ul>
+      <div class="tag-list" id="pm-tags"></div>
+
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; padding-top:12px; border-top:1px solid var(--border-subtle);">
+        <span class="mono text-muted" id="pm-slot" style="font-size:0.76rem;"></span>
+        <button class="btn btn-ghost btn-sm" type="button" data-close-modal>Close Dossier</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRIVACY-SAFE CONTACT MODAL -->
+  <div class="modal-backdrop" id="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+    <div class="modal-dialog modal-dialog-sm">
+      <div class="modal-header">
+        <div>
+          <p class="section-kicker" style="margin-bottom:2px;">Direct Channels // Anti-Scrape Mode</p>
+          <h2 id="contact-modal-title" style="font-size:1.35rem;">Verified Profiles &amp; Handles</h2>
+        </div>
+        <button class="modal-close" type="button" data-close-modal aria-label="Close contact dialog">&times;</button>
+      </div>
+      <p class="text-muted" style="font-size:0.9rem; margin-bottom:16px;">
+        Per SITE 1101 privacy guidelines, raw personal email addresses and phone numbers are omitted from public HTML. Connect or copy verified engineering handles below:
+      </p>
+
+      <div class="handle-row">
+        <div class="handle-meta">
+          <span class="handle-label">GITHUB REPOSITORY</span>
+          <span class="handle-value">github.com/akbarbagirov</span>
+        </div>
+        <div style="display:flex; gap:8px;">
+          <button class="btn btn-ghost btn-sm" type="button" data-copy-text="https://github.com/akbarbagirov">Copy</button>
+          <a class="btn btn-primary btn-sm" href="https://github.com/akbarbagirov" target="_blank" rel="noopener noreferrer">Open</a>
+        </div>
+      </div>
+
+      <div class="handle-row">
+        <div class="handle-meta">
+          <span class="handle-label">LINKEDIN PROFILE</span>
+          <span class="handle-value">linkedin.com/in/akbarbagirov</span>
+        </div>
+        <div style="display:flex; gap:8px;">
+          <button class="btn btn-ghost btn-sm" type="button" data-copy-text="https://www.linkedin.com/in/akbarbagirov">Copy</button>
+          <a class="btn btn-violet btn-sm" href="https://www.linkedin.com/in/akbarbagirov" target="_blank" rel="noopener noreferrer">Open</a>
+        </div>
+      </div>
+
+      <div class="handle-row">
+        <div class="handle-meta">
+          <span class="handle-label">CODEFORCES (PEAK 1549)</span>
+          <span class="handle-value">codeforces.com/profile/akbarbagirov</span>
+        </div>
+        <div style="display:flex; gap:8px;">
+          <button class="btn btn-ghost btn-sm" type="button" data-copy-text="https://codeforces.com/profile/akbarbagirov">Copy</button>
+          <a class="btn btn-ghost btn-sm" href="https://codeforces.com/profile/akbarbagirov" target="_blank" rel="noopener noreferrer">Open</a>
+        </div>
+      </div>
+
+      <div class="handle-row" style="margin-bottom:0;">
+        <div class="handle-meta">
+          <span class="handle-label">INSTITUTION &amp; ICPC TEAM</span>
+          <span class="handle-value">ADA University // Team ADA U 6</span>
+        </div>
+        <button class="btn btn-ghost btn-sm" type="button" data-copy-text="Akbar Baghirov — ADA University (ICPC Team ADA U 6)">Copy ID</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-meta">
+        <strong class="text-primary">Akbar Baghirov (Əkbər Bağırov)</strong> &middot; SITE 1101: Principles of Information Systems (Project 04) &middot; ADA University
+      </div>
+      <div class="footer-links">
+        <a class="footer-link" href="https://github.com/akbarbagirov" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+        <a class="footer-link" href="https://www.linkedin.com/in/akbarbagirov" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="footer-link" href="https://codeforces.com/profile/akbarbagirov" target="_blank" rel="noopener noreferrer">Codeforces</a>
+        <button class="footer-link" type="button" data-open-contact>Contact Handles</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
