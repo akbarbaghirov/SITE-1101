@@ -38,8 +38,8 @@
       xRatio: 0.50,
       yRatio: 0.20,
       summary:
-        'Bronze Medalist & Finalist at the Republic Subject Olympiads (RFO) in Informatics; competitive programming in C++ (1549 Codeforces rating, 93rd global Div. 2 finish) and mentoring younger students for the Azercell Cup.',
-      highlights: 'RFO Bronze Medal · Codeforces 1549 · 93rd Global Div. 2 · Azercell Cup Mentor'
+        'Bronze Medalist & Finalist at the Republic Subject Olympiads (RFO) in Informatics; competitive programming in C++ (1799 Codeforces rating, 93rd global Div. 2 finish) and mentoring younger students for the Azercell Cup.',
+      highlights: 'RFO Bronze Medal · Codeforces 1799 · 93rd Global Div. 2 · Azercell Cup Mentor'
     },
     {
       id: 'b3',

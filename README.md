@@ -9,7 +9,7 @@
 
 ## Architecture & Repository Structure
 
-All asset references across HTML, CSS, and JavaScript use strict **relative paths** (`./css/...`, `./js/...`, `./assets/images/...`) so the site deploys cleanly on GitHub Pages at both root user domains (`https://akbarbagirov.github.io`) and project subpaths (`https://akbarbagirov.github.io/SITE-1101`).
+All asset references across HTML, CSS, and JavaScript use strict **relative paths** (`./css/...`, `./js/...`, `./assets/images/...`) so the site deploys cleanly on GitHub Pages at both root user domains (`https://akbarbaghirov.github.io`) and project subpaths (`https://akbarbaghirov.github.io/SITE-1101`).
 
 ```text
 SITE-1101/
@@ -78,8 +78,8 @@ python3 -m http.server 8080
 Then visit `http://localhost:8080`.
 
 ### GitHub Pages Activation
-1. Push this repository to GitHub (e.g., `github.com/akbarbagirov/SITE-1101`).
+1. Push this repository to GitHub (e.g., `github.com/akbarbaghirov/SITE-1101`).
 2. Open **Settings → Pages** in the GitHub repository.
 3. Under **Build and deployment → Source**, select **Deploy from a branch**.
 4. Choose branch `main` and folder `/ (root)`, then click **Save**.
-5. The live portfolio will publish at `https://akbarbagirov.github.io/SITE-1101/`.
+5. The live portfolio will publish at `https://akbarbaghirov.github.io/SITE-1101/`.

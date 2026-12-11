@@ -24,6 +24,6 @@
   <!-- Rating Box -->
   <rect x="475" y="125" width="245" height="225" rx="14" fill="#111827" stroke="#06B6D4" stroke-width="3"/>
   <text x="597" y="195" fill="#F8FAFC" font-family="monospace" font-size="22" font-weight="700" text-anchor="middle">C++20</text>
-  <text x="597" y="242" fill="#10B981" font-family="monospace" font-size="20" font-weight="700" text-anchor="middle">CF 1549</text>
+  <text x="597" y="242" fill="#10B981" font-family="monospace" font-size="20" font-weight="700" text-anchor="middle">CF 1799</text>
   <text x="597" y="288" fill="#06B6D4" font-family="monospace" font-size="18" font-weight="700" text-anchor="middle">ADA U 6</text>
 </svg>

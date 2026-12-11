@@ -136,13 +136,13 @@
     'cpp-algo': {
       badge: 'ALGORITHMS // C++20',
       title: 'C++ Algorithmic Engineering (RFO & ICPC ADA U 6)',
-      subtitle: 'RFO Bronze Medalist, ~1549 Codeforces & ICPC Semi-Finalist',
+      subtitle: 'RFO Bronze Medalist, 1799 Codeforces & ICPC Semi-Finalist',
       image: './assets/images/competitive-programming.jpg',
       fallback: './assets/images/competitive-programming.svg',
       summary:
         'Competitive programming in C++ across graph theory, dynamic programming, and data structures—earning national Olympiad recognition and representing ADA University in ICPC.',
       specs: [
-        'Competitive Credentials: RFO Informatics Bronze Medalist & Finalist (2024–2026); ~1549 Codeforces rating (93rd place in Div. 2).',
+        'Competitive Credentials: RFO Informatics Bronze Medalist & Finalist (2024–2026); 1799 Codeforces rating (93rd place in Div. 2).',
         'ICPC Representation: Active member of ADA University ICPC Semi-Finalist team ADA U 6.',
         'Mentorship Impact: C++ instructor and mentor preparing middle-school students for the Azercell Cup.'
       ],
