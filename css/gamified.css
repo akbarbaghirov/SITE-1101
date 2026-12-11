@@ -1,12 +1,12 @@
 /* ==========================================================================
-   SUBSEA ROV SONAR & TELEMETRY MISSION — GAMIFIED HUD STYLES
-   about.html (+10% Bonus Centerpiece)
+   SUBSEA ROV EXPEDITION: DEPTH DESCENT (2022 -> 2026)
+   about.html — Panoramic Side-Scrolling Underwater Expedition HUD
    ========================================================================== */
 
 .mission-shell {
   background: #111827;
   border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: var(--radius-lg);
+  border-radius: 16px;
   overflow: hidden;
 }
 
@@ -16,8 +16,8 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 14px;
-  padding: 14px 20px;
+  gap: 16px;
+  padding: 16px 22px;
   background: #111827;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
@@ -26,28 +26,28 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 16px;
+  gap: 24px;
 }
 
 .hud-stat {
   display: flex;
   flex-direction: column;
-  gap: 2px;
+  gap: 3px;
 }
 
 .hud-stat-label {
   font-family: var(--font-mono);
   font-size: 0.68rem;
-  color: var(--text-muted);
+  color: #64748B;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 
 .hud-stat-val {
   font-family: var(--font-mono);
-  font-size: 0.96rem;
-  font-weight: 700;
-  color: var(--accent-cyan);
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: #F8FAFC;
 }
 
 .hud-xp-wrap {
@@ -57,11 +57,10 @@
 }
 
 .hud-xp-track {
-  width: 120px;
-  height: 8px;
+  width: 112px;
+  height: 6px;
   border-radius: 999px;
-  background: var(--bg-elevated);
-  border: 1px solid var(--border-subtle);
+  background: rgba(255, 255, 255, 0.06);
   overflow: hidden;
 }
 
@@ -79,25 +78,22 @@
   gap: 10px;
 }
 
-/* Main Console Grid: Canvas + Hardware Rack */
-.mission-grid {
-  display: grid;
-  grid-template-columns: 1.55fr 0.95fr;
+.btn-autopilot.active {
+  background: rgba(56, 189, 248, 0.16);
+  border-color: #38BDF8;
+  color: #38BDF8;
 }
 
-.sonar-stage {
+/* Full-Width Panoramic Expedition Stage */
+.expedition-stage {
   position: relative;
-  background: #050811;
-  border-right: 1px solid var(--border-subtle);
-  display: flex;
-  flex-direction: column;
+  background: #060B14;
 }
 
 .sonar-canvas-wrap {
   position: relative;
   width: 100%;
-  aspect-ratio: 16 / 10;
-  min-height: 340px;
+  aspect-ratio: 960 / 400;
   overflow: hidden;
 }
 
@@ -112,22 +108,22 @@
 .sonar-overlay-top {
   position: absolute;
   top: 12px;
-  left: 12px;
-  right: 12px;
+  left: 16px;
+  right: 16px;
   display: flex;
   justify-content: space-between;
   align-items: center;
   pointer-events: none;
   font-family: var(--font-mono);
   font-size: 0.72rem;
-  color: var(--text-secondary);
+  color: #94A3B8;
 }
 
 .sonar-pill {
-  background: rgba(9, 13, 22, 0.85);
-  border: 1px solid var(--border-subtle);
+  background: rgba(11, 15, 25, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.08);
   padding: 4px 10px;
-  border-radius: var(--radius-sm);
+  border-radius: 6px;
 }
 
 /* Controls Strip Below Canvas */
@@ -137,24 +133,24 @@
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 12px 16px;
-  background: rgba(9, 13, 22, 0.88);
-  border-top: 1px solid var(--border-subtle);
+  padding: 12px 22px;
+  background: #0E1422;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
 }
 
 .control-hint {
   font-family: var(--font-mono);
   font-size: 0.75rem;
-  color: var(--text-muted);
+  color: #94A3B8;
 }
 
 .kbd {
   display: inline-block;
   padding: 2px 6px;
   border-radius: 4px;
-  background: var(--bg-elevated);
-  border: 1px solid var(--border-subtle);
-  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  color: #F8FAFC;
   font-size: 0.72rem;
 }
 
@@ -165,14 +161,14 @@
 }
 
 .dpad-btn {
-  width: 34px;
-  height: 34px;
-  border-radius: var(--radius-sm);
-  background: var(--bg-elevated);
-  border: 1px solid var(--border-subtle);
-  color: var(--text-primary);
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  color: #F8FAFC;
   font-family: var(--font-mono);
-  font-size: 0.85rem;
+  font-size: 0.84rem;
   display: grid;
   place-items: center;
   transition: var(--transition);
@@ -180,118 +176,94 @@
 
 .dpad-btn:hover,
 .dpad-btn:active {
-  border-color: var(--accent-cyan);
-  color: var(--accent-cyan);
-  background: var(--accent-cyan-soft);
+  border-color: #38BDF8;
+  color: #38BDF8;
 }
 
-/* Right Side: ROV Module Rack + Active Dossier */
-.hud-sidebar {
+/* Depth Waypoints & Active Milestone Readout Bar */
+.waypoint-bar {
   display: flex;
-  flex-direction: column;
-  padding: 20px;
-  gap: 18px;
-  background: var(--bg-elevated);
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 14px 22px;
+  background: #111827;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
 }
 
-.module-rack-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+.waypoint-pill {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
   font-family: var(--font-mono);
   font-size: 0.74rem;
-  color: var(--accent-cyan);
-  margin-bottom: 10px;
-}
-
-.module-rack {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 10px;
-}
-
-.module-chip {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 7px 10px;
-  border-radius: var(--radius-sm);
-  background: var(--bg-surface);
-  border: 1px solid var(--border-subtle);
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  color: var(--text-muted);
+  color: #94A3B8;
   transition: var(--transition);
 }
 
-.module-chip .mod-led {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #334155;
-  flex-shrink: 0;
+.waypoint-pill:hover {
+  border-color: rgba(255, 255, 255, 0.22);
+  color: #F8FAFC;
 }
 
-.module-chip.installed {
-  color: var(--text-primary);
-  border-color: rgba(56, 189, 248, 0.4);
-  background: rgba(56, 189, 248, 0.08);
+.waypoint-pill.unlocked {
+  color: #CBD5E1;
+  border-color: rgba(255, 255, 255, 0.16);
 }
 
-.module-chip.installed .mod-led {
-  background: #38BDF8;
+.waypoint-pill.active {
+  background: rgba(56, 189, 248, 0.14);
+  border-color: #38BDF8;
+  color: #38BDF8;
 }
 
-/* Active Beacon Dossier Panel */
-.active-beacon-panel {
-  flex: 1;
+.expedition-readout {
+  padding: 22px 24px;
   background: #111827;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: var(--radius-md);
-  padding: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
 
-.active-beacon-panel.unlocked {
-  border-color: rgba(56, 189, 248, 0.35);
+.expedition-readout.unlocked {
+  border-top-color: rgba(56, 189, 248, 0.35);
 }
 
-.active-beacon-panel h3 {
-  font-size: 1.05rem;
+.expedition-readout h3 {
+  font-size: 1.15rem;
 }
 
-.active-beacon-panel p {
-  font-size: 0.88rem;
-  color: var(--text-secondary);
+.expedition-readout p {
+  font-size: 0.94rem;
+  color: #CBD5E1;
+  max-width: 82ch;
 }
 
-/* Unlocked Beacon Log Cards Grid */
+/* 6 Milestone Cards Grid */
 .beacon-cards-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-  margin-top: 24px;
+  gap: 28px;
+  margin-top: 28px;
 }
 
 .beacon-card {
   position: relative;
   background: #111827;
   border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: var(--radius-md);
-  padding: 20px;
+  border-radius: 14px;
+  padding: 24px;
   transition: var(--transition);
 }
 
 .beacon-card.locked {
-  opacity: 0.55;
+  opacity: 0.52;
   border-style: dashed;
 }
 
 .beacon-card.unlocked {
   border-color: rgba(255, 255, 255, 0.14);
-  background: #111827;
 }
 
 .beacon-card.selected {
@@ -303,29 +275,21 @@
   justify-content: space-between;
   align-items: center;
   gap: 8px;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 
 .beacon-card h3 {
-  font-size: 1rem;
+  font-size: 1.04rem;
   margin-bottom: 8px;
 }
 
 .beacon-card p {
-  font-size: 0.87rem;
-  color: var(--text-muted);
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: #94A3B8;
 }
 
 @media (max-width: 1024px) {
-  .mission-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .sonar-stage {
-    border-right: none;
-    border-bottom: 1px solid var(--border-subtle);
-  }
-
   .beacon-cards-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -334,5 +298,9 @@
 @media (max-width: 680px) {
   .beacon-cards-grid {
     grid-template-columns: 1fr;
+  }
+
+  .hud-stats {
+    gap: 14px;
   }
 }

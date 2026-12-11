@@ -1,35 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
-  <defs>
-    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090D16"/>
-      <stop offset="100%" stop-color="#111827"/>
-    </linearGradient>
-    <radialGradient id="pglow" cx="50%" cy="46%" r="48%">
-      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.22"/>
-      <stop offset="65%" stop-color="#8B5CF6" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#090D16" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="pgrid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-opacity="0.06" stroke-width="1"/>
-    </pattern>
-  </defs>
-  <rect width="600" height="600" fill="url(#pbg)"/>
-  <rect width="600" height="600" fill="url(#pgrid)"/>
-  <rect width="600" height="600" fill="url(#pglow)"/>
-  <!-- Outer geometric sonar rings -->
-  <circle cx="300" cy="275" r="190" fill="none" stroke="#06B6D4" stroke-opacity="0.24" stroke-width="2" stroke-dasharray="10 10"/>
-  <circle cx="300" cy="275" r="142" fill="none" stroke="#8B5CF6" stroke-opacity="0.38" stroke-width="2"/>
-  <!-- Minimalist ROV / AB Geometric Emblem -->
-  <polygon points="300,155 404,215 404,335 300,395 196,335 196,215" fill="#0F172A" stroke="#06B6D4" stroke-width="3"/>
-  <!-- Thruster fins -->
-  <rect x="164" y="245" width="22" height="60" rx="6" fill="#111827" stroke="#38BDF8" stroke-width="2.5"/>
-  <rect x="414" y="245" width="22" height="60" rx="6" fill="#111827" stroke="#38BDF8" stroke-width="2.5"/>
-  <!-- Monogram AB -->
-  <path d="M 244 316 L 274 234 L 304 316 M 254 292 L 294 292" fill="none" stroke="#F8FAFC" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 322 234 L 322 316 L 352 316 A 20 20 0 0 0 352 275 L 322 275 M 322 234 L 348 234 A 20 20 0 0 1 348 275" fill="none" stroke="#06B6D4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <!-- UV-LED status arc -->
-  <circle cx="300" cy="182" r="7" fill="#8B5CF6"/>
-  <circle cx="300" cy="368" r="7" fill="#10B981"/>
-  <!-- Clean corner brackets -->
-  <path d="M 36 72 L 36 36 L 72 36 M 528 36 L 564 36 L 564 72 M 36 528 L 36 564 L 72 564 M 528 564 L 564 564 L 564 528" fill="none" stroke="#06B6D4" stroke-width="3" stroke-linecap="round"/>
+  <rect width="600" height="600" fill="#0B0F19"/>
+  <circle cx="300" cy="300" r="196" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="2" stroke-dasharray="10 10"/>
+  <circle cx="300" cy="300" r="148" fill="none" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="2"/>
+  <polygon points="300,176 408,238 408,362 300,424 192,362 192,238" fill="#111827" stroke="#38BDF8" stroke-width="3"/>
+  <rect x="160" y="268" width="22" height="64" rx="8" fill="#162032" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="2"/>
+  <rect x="418" y="268" width="22" height="64" rx="8" fill="#162032" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="2"/>
+  <path d="M 244 340 L 274 256 L 304 340 M 254 314 L 294 314" fill="none" stroke="#F8FAFC" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 322 256 L 322 340 L 352 340 A 21 21 0 0 0 352 298 L 322 298 M 322 256 L 348 256 A 21 21 0 0 1 348 298" fill="none" stroke="#38BDF8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="300" cy="204" r="6" fill="#38BDF8"/>
 </svg>

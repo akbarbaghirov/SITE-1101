@@ -1,29 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
-  <defs>
-    <pattern id="g5" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#38BDF8" stroke-opacity="0.07" stroke-width="1"/>
-    </pattern>
-  </defs>
-  <rect width="800" height="480" fill="#090D16"/>
-  <rect width="800" height="480" fill="url(#g5)"/>
-  <!-- PCB Board -->
-  <rect x="115" y="100" width="330" height="280" rx="16" fill="#0B1324" stroke="#10B981" stroke-width="3"/>
-  <!-- Traces -->
-  <path d="M 155 170 L 210 170 L 235 195 M 155 215 L 235 215 M 335 215 L 405 215 M 335 255 L 395 255 L 395 315" fill="none" stroke="#06B6D4" stroke-width="3"/>
-  <path d="M 280 285 L 280 335 L 185 335" fill="none" stroke="#8B5CF6" stroke-width="3"/>
-  <!-- MCU QFP -->
-  <rect x="230" y="185" width="110" height="110" rx="8" fill="#111827" stroke="#06B6D4" stroke-width="2.5"/>
-  <text x="285" y="246" fill="#F8FAFC" font-family="monospace" font-size="16" font-weight="700" text-anchor="middle">STM32/ESP</text>
-  <!-- Pads -->
-  <g fill="#F59E0B">
-    <circle cx="142" cy="155" r="6"/><circle cx="142" cy="185" r="6"/><circle cx="142" cy="215" r="6"/><circle cx="142" cy="245" r="6"/>
-    <circle cx="418" cy="155" r="6"/><circle cx="418" cy="185" r="6"/><circle cx="418" cy="215" r="6"/><circle cx="418" cy="245" r="6"/>
+  <rect width="800" height="480" fill="#0D1321"/>
+  <rect x="115" y="100" width="330" height="280" rx="16" fill="#111827" stroke="#FFFFFF" stroke-opacity="0.20" stroke-width="2.5"/>
+  <path d="M 155 170 L 210 170 L 235 195 M 155 215 L 235 215 M 335 215 L 405 215 M 335 255 L 395 255 L 395 315" fill="none" stroke="#38BDF8" stroke-width="2.5"/>
+  <path d="M 280 285 L 280 335 L 185 335" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2.5"/>
+  <rect x="230" y="185" width="110" height="110" rx="10" fill="#162032" stroke="#38BDF8" stroke-width="2.5"/>
+  <text x="285" y="246" fill="#F8FAFC" font-family="monospace" font-size="16" font-weight="700" text-anchor="middle">STM32</text>
+  <g fill="#94A3B8">
+    <circle cx="142" cy="155" r="5"/><circle cx="142" cy="185" r="5"/><circle cx="142" cy="215" r="5"/><circle cx="142" cy="245" r="5"/>
+    <circle cx="418" cy="155" r="5"/><circle cx="418" cy="185" r="5"/><circle cx="418" cy="215" r="5"/><circle cx="418" cy="245" r="5"/>
   </g>
-  <!-- 3-Phase ESC Block -->
-  <rect x="495" y="120" width="215" height="240" rx="14" fill="#111827" stroke="#06B6D4" stroke-width="3"/>
-  <text x="602" y="165" fill="#06B6D4" font-family="monospace" font-size="18" font-weight="700" text-anchor="middle">20A ESC</text>
-  <rect x="520" y="195" width="46" height="80" rx="6" fill="#0F172A" stroke="#8B5CF6" stroke-width="2"/>
-  <rect x="579" y="195" width="46" height="80" rx="6" fill="#0F172A" stroke="#8B5CF6" stroke-width="2"/>
-  <rect x="638" y="195" width="46" height="80" rx="6" fill="#0F172A" stroke="#8B5CF6" stroke-width="2"/>
-  <text x="602" y="320" fill="#10B981" font-family="monospace" font-size="15" font-weight="700" text-anchor="middle">MAVLINK</text>
+  <rect x="495" y="120" width="215" height="240" rx="14" fill="#111827" stroke="#38BDF8" stroke-width="2.5"/>
+  <text x="602" y="165" fill="#38BDF8" font-family="monospace" font-size="18" font-weight="700" text-anchor="middle">KICAD 9</text>
+  <rect x="520" y="195" width="46" height="80" rx="6" fill="#162032" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="579" y="195" width="46" height="80" rx="6" fill="#162032" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="638" y="195" width="46" height="80" rx="6" fill="#162032" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+  <text x="602" y="320" fill="#F8FAFC" font-family="monospace" font-size="16" font-weight="700" text-anchor="middle">MAVLINK</text>
 </svg>

@@ -1,22 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
-  <defs>
-    <pattern id="g3" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-opacity="0.07" stroke-width="1"/>
-    </pattern>
-  </defs>
-  <rect width="800" height="480" fill="#090D16"/>
-  <rect width="800" height="480" fill="url(#g3)"/>
-  <!-- Closed-loop control blocks -->
-  <rect x="85" y="150" width="165" height="90" rx="12" fill="#111827" stroke="#06B6D4" stroke-width="3"/>
-  <text x="167" y="202" fill="#06B6D4" font-family="monospace" font-size="18" font-weight="700" text-anchor="middle">SENSORS</text>
-  <line x1="250" y1="195" x2="318" y2="195" stroke="#06B6D4" stroke-width="3.5"/>
-  <rect x="318" y="140" width="180" height="110" rx="12" fill="#111827" stroke="#8B5CF6" stroke-width="3"/>
+  <rect width="800" height="480" fill="#0D1321"/>
+  <rect x="85" y="150" width="165" height="90" rx="14" fill="#111827" stroke="#FFFFFF" stroke-opacity="0.20" stroke-width="2.5"/>
+  <text x="167" y="202" fill="#94A3B8" font-family="monospace" font-size="18" font-weight="700" text-anchor="middle">SENSORS</text>
+  <line x1="250" y1="195" x2="318" y2="195" stroke="#38BDF8" stroke-width="3"/>
+  <rect x="318" y="140" width="180" height="110" rx="14" fill="#162032" stroke="#38BDF8" stroke-width="2.5"/>
   <text x="408" y="202" fill="#F8FAFC" font-family="monospace" font-size="18" font-weight="700" text-anchor="middle">CONTROL</text>
-  <line x1="498" y1="195" x2="565" y2="195" stroke="#10B981" stroke-width="3.5"/>
-  <rect x="565" y="150" width="165" height="90" rx="12" fill="#111827" stroke="#10B981" stroke-width="3"/>
-  <text x="647" y="202" fill="#10B981" font-family="monospace" font-size="18" font-weight="700" text-anchor="middle">MOTORS</text>
-  <!-- Feedback loop -->
-  <path d="M 647 240 L 647 340 L 167 340 L 167 240" fill="none" stroke="#38BDF8" stroke-width="3" stroke-dasharray="10 8"/>
-  <rect x="318" y="318" width="180" height="44" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="2"/>
-  <text x="408" y="346" fill="#38BDF8" font-family="monospace" font-size="15" font-weight="700" text-anchor="middle">FEEDBACK</text>
+  <line x1="498" y1="195" x2="565" y2="195" stroke="#38BDF8" stroke-width="3"/>
+  <rect x="565" y="150" width="165" height="90" rx="14" fill="#111827" stroke="#FFFFFF" stroke-opacity="0.20" stroke-width="2.5"/>
+  <text x="647" y="202" fill="#94A3B8" font-family="monospace" font-size="18" font-weight="700" text-anchor="middle">MOTORS</text>
+  <path d="M 647 240 L 647 340 L 167 340 L 167 240" fill="none" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="3" stroke-dasharray="10 8"/>
+  <rect x="318" y="318" width="180" height="44" rx="10" fill="#111827" stroke="#38BDF8" stroke-width="2"/>
+  <text x="408" y="346" fill="#38BDF8" font-family="monospace" font-size="16" font-weight="700" text-anchor="middle">FEEDBACK</text>
 </svg>

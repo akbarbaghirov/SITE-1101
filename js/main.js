@@ -1,7 +1,7 @@
 /* ==========================================================================
    MAIN APPLICATION SCRIPT — AKBAR BAGHIROV PORTFOLIO (SITE 1101)
-   Handles navigation, UTC HUD clock, project filtering, detail modals,
-   and privacy-safe contact handle copying.
+   Handles navigation, Ctrl+K / Cmd+K command palette, project filtering,
+   detail modals, and privacy-safe contact handle copying.
    ========================================================================== */
 
 (function () {
@@ -178,23 +178,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     3. LIVE TELEMETRY UTC CLOCK (INDEX HERO)
-     ------------------------------------------------------------------------ */
-  const clockEl = document.getElementById('utc-clock');
-  if (clockEl) {
-    const updateClock = function () {
-      const now = new Date();
-      const hh = String(now.getUTCHours()).padStart(2, '0');
-      const mm = String(now.getUTCMinutes()).padStart(2, '0');
-      const ss = String(now.getUTCSeconds()).padStart(2, '0');
-      clockEl.textContent = 'UTC ' + hh + ':' + mm + ':' + ss;
-    };
-    updateClock();
-    setInterval(updateClock, 1000);
-  }
-
-  /* ------------------------------------------------------------------------
-     4. MODAL HELPERS (CONTACT & PROJECT DETAILS)
+     3. MODAL HELPERS (CONTACT & PROJECT DETAILS)
      ------------------------------------------------------------------------ */
   const contactModal = document.getElementById('contact-modal');
   const projectModal = document.getElementById('project-modal');
@@ -237,44 +221,280 @@
     });
   });
 
-  document.addEventListener('keydown', function (evt) {
-    if (evt.key === 'Escape') {
-      closeAllModals();
+  // Modal Escape handling is unified in the Command Palette keydown listener above.
+
+  function copyTextToClipboard(text, onDone) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        if (onDone) onDone(true);
+      }).catch(function () {
+        if (onDone) onDone(false);
+      });
+    } else {
+      const tmp = document.createElement('textarea');
+      tmp.value = text;
+      tmp.setAttribute('readonly', '');
+      tmp.style.position = 'absolute';
+      tmp.style.left = '-9999px';
+      document.body.appendChild(tmp);
+      tmp.select();
+      document.execCommand('copy');
+      document.body.removeChild(tmp);
+      if (onDone) onDone(true);
     }
-  });
+  }
 
   /* Copy-to-Clipboard for Handles */
   document.querySelectorAll('[data-copy-text]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       const text = btn.getAttribute('data-copy-text') || '';
       const original = btn.textContent;
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(function () {
-          btn.textContent = 'Copied!';
-          btn.classList.add('text-emerald');
-          setTimeout(function () {
-            btn.textContent = original;
-            btn.classList.remove('text-emerald');
-          }, 1600);
-        }).catch(function () {
-          btn.textContent = 'Ready';
-        });
-      } else {
-        const tmp = document.createElement('textarea');
-        tmp.value = text;
-        tmp.setAttribute('readonly', '');
-        tmp.style.position = 'absolute';
-        tmp.style.left = '-9999px';
-        document.body.appendChild(tmp);
-        tmp.select();
-        document.execCommand('copy');
-        document.body.removeChild(tmp);
-        btn.textContent = 'Copied!';
+      copyTextToClipboard(text, function (ok) {
+        btn.textContent = ok ? 'Copied!' : 'Ready';
         setTimeout(function () {
           btn.textContent = original;
         }, 1600);
+      });
+    });
+  });
+
+  /* ------------------------------------------------------------------------
+     4. COMMAND PALETTE (CTRL+K / CMD+K)
+     ------------------------------------------------------------------------ */
+  const CMDK_ACTIONS = [
+    {
+      label: 'Navigate: Home Overview',
+      hint: 'Page',
+      keywords: 'home index bio overview',
+      run: function () { window.location.href = './index.html'; }
+    },
+    {
+      label: 'Navigate: Subsea ROV Expedition & Resume',
+      hint: '2022 → 2026',
+      keywords: 'about rov expedition sonar resume timeline skills',
+      run: function () { window.location.href = './about.html#rov-mission'; }
+    },
+    {
+      label: 'Navigate: All Engineering Projects',
+      hint: '9 Builds',
+      keywords: 'projects showcase hardware embedded firmware',
+      run: function () { window.location.href = './projects.html'; }
+    },
+    {
+      label: 'Navigate: SITE 1101 Core Projects (1–3)',
+      hint: 'Coursework',
+      keywords: 'site 1101 digital logic hour of code robotics core',
+      run: function () { window.location.href = './projects.html#site1101-core'; }
+    },
+    {
+      label: 'Copy GitHub: github.com/akbarbaghirov',
+      hint: 'Copy URL',
+      copyValue: 'https://github.com/akbarbaghirov',
+      keywords: 'github repository code akbarbaghirov'
+    },
+    {
+      label: 'Copy LinkedIn: linkedin.com/in/əkbər-bağırov',
+      hint: 'Copy URL',
+      copyValue: 'https://www.linkedin.com/in/%C9%99kb%C9%99r-ba%C4%9F%C4%B1rov-a4a692387/',
+      keywords: 'linkedin profile network'
+    },
+    {
+      label: 'Copy Codeforces: Akbarr1 (1799 Rating)',
+      hint: 'Copy URL',
+      copyValue: 'https://codeforces.com/profile/Akbarr1',
+      keywords: 'codeforces akbarr1 1799 competitive programming'
+    },
+    {
+      label: 'Open Verified Profiles & Handles',
+      hint: 'Modal',
+      keywords: 'contact handles social modal links',
+      run: function () {
+        closeCmdk();
+        openModal(contactModal);
+      }
+    }
+  ];
+
+  const cmdkBackdrop = document.createElement('div');
+  cmdkBackdrop.id = 'cmdk-modal';
+  cmdkBackdrop.className = 'cmdk-backdrop';
+  cmdkBackdrop.setAttribute('role', 'dialog');
+  cmdkBackdrop.setAttribute('aria-modal', 'true');
+  cmdkBackdrop.setAttribute('aria-label', 'Quick Navigation Command Palette');
+  cmdkBackdrop.innerHTML =
+    '<div class="cmdk-dialog">' +
+      '<div class="cmdk-input-wrap">' +
+        '<span class="mono" style="font-size:0.8rem;">&gt;_</span>' +
+        '<input type="text" class="cmdk-input" id="cmdk-input" placeholder="Type a command or search pages &amp; handles..." autocomplete="off" aria-label="Search commands">' +
+        '<button type="button" class="modal-close" id="cmdk-close" aria-label="Close command palette">&times;</button>' +
+      '</div>' +
+      '<ul class="cmdk-list" id="cmdk-list" role="listbox"></ul>' +
+      '<div class="cmdk-footer">' +
+        '<span>&uarr;&darr; navigate &middot; &crarr; select</span>' +
+        '<span>ESC to close</span>' +
+      '</div>' +
+    '</div>';
+  document.body.appendChild(cmdkBackdrop);
+
+  const cmdkInput = document.getElementById('cmdk-input');
+  const cmdkList = document.getElementById('cmdk-list');
+  const cmdkCloseBtn = document.getElementById('cmdk-close');
+  let cmdkFiltered = CMDK_ACTIONS.slice();
+  let cmdkActiveIndex = 0;
+  let cmdkLastTrigger = null;
+
+  function renderCmdkList() {
+    cmdkList.innerHTML = '';
+    if (!cmdkFiltered.length) {
+      const empty = document.createElement('li');
+      empty.className = 'cmdk-empty';
+      empty.textContent = 'No matching commands.';
+      cmdkList.appendChild(empty);
+      return;
+    }
+
+    cmdkFiltered.forEach(function (item, idx) {
+      const li = document.createElement('li');
+      li.className = 'cmdk-item' + (idx === cmdkActiveIndex ? ' active' : '');
+      li.setAttribute('role', 'option');
+      li.setAttribute('aria-selected', String(idx === cmdkActiveIndex));
+
+      const labelSpan = document.createElement('span');
+      labelSpan.textContent = item.label;
+
+      const hintSpan = document.createElement('span');
+      hintSpan.className = 'cmdk-item-hint';
+      hintSpan.textContent = item.hint;
+
+      li.appendChild(labelSpan);
+      li.appendChild(hintSpan);
+
+      li.addEventListener('mouseenter', function () {
+        cmdkActiveIndex = idx;
+        updateCmdkSelection();
+      });
+      li.addEventListener('click', function () {
+        executeCmdkItem(item, hintSpan);
+      });
+
+      cmdkList.appendChild(li);
+    });
+  }
+
+  function updateCmdkSelection() {
+    const items = cmdkList.querySelectorAll('.cmdk-item');
+    items.forEach(function (el, idx) {
+      const isActive = idx === cmdkActiveIndex;
+      el.classList.toggle('active', isActive);
+      el.setAttribute('aria-selected', String(isActive));
+      if (isActive && typeof el.scrollIntoView === 'function') {
+        el.scrollIntoView({ block: 'nearest' });
       }
     });
+  }
+
+  function executeCmdkItem(item, hintEl) {
+    if (!item) return;
+    if (item.copyValue) {
+      copyTextToClipboard(item.copyValue, function () {
+        if (hintEl) hintEl.textContent = 'Copied!';
+        setTimeout(function () {
+          closeCmdk();
+        }, 420);
+      });
+    } else if (typeof item.run === 'function') {
+      item.run();
+    }
+  }
+
+  function openCmdk(triggerEl) {
+    closeAllModals();
+    cmdkLastTrigger = triggerEl || document.activeElement;
+    cmdkBackdrop.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    cmdkInput.value = '';
+    cmdkFiltered = CMDK_ACTIONS.slice();
+    cmdkActiveIndex = 0;
+    renderCmdkList();
+    setTimeout(function () { cmdkInput.focus(); }, 10);
+  }
+
+  function closeCmdk() {
+    if (!cmdkBackdrop.classList.contains('open')) return;
+    cmdkBackdrop.classList.remove('open');
+    document.body.style.overflow = '';
+    if (cmdkLastTrigger && typeof cmdkLastTrigger.focus === 'function') {
+      cmdkLastTrigger.focus();
+      cmdkLastTrigger = null;
+    }
+  }
+
+  document.querySelectorAll('[data-open-cmdk]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      if (cmdkBackdrop.classList.contains('open')) {
+        closeCmdk();
+      } else {
+        openCmdk(btn);
+      }
+    });
+  });
+
+  if (cmdkCloseBtn) {
+    cmdkCloseBtn.addEventListener('click', closeCmdk);
+  }
+
+  cmdkBackdrop.addEventListener('click', function (evt) {
+    if (evt.target === cmdkBackdrop) closeCmdk();
+  });
+
+  cmdkInput.addEventListener('input', function () {
+    const q = cmdkInput.value.trim().toLowerCase();
+    cmdkFiltered = CMDK_ACTIONS.filter(function (item) {
+      return !q ||
+        item.label.toLowerCase().indexOf(q) !== -1 ||
+        item.hint.toLowerCase().indexOf(q) !== -1 ||
+        item.keywords.toLowerCase().indexOf(q) !== -1;
+    });
+    cmdkActiveIndex = 0;
+    renderCmdkList();
+  });
+
+  cmdkInput.addEventListener('keydown', function (evt) {
+    if (!cmdkFiltered.length) return;
+    if (evt.key === 'ArrowDown') {
+      evt.preventDefault();
+      cmdkActiveIndex = (cmdkActiveIndex + 1) % cmdkFiltered.length;
+      updateCmdkSelection();
+    } else if (evt.key === 'ArrowUp') {
+      evt.preventDefault();
+      cmdkActiveIndex = (cmdkActiveIndex - 1 + cmdkFiltered.length) % cmdkFiltered.length;
+      updateCmdkSelection();
+    } else if (evt.key === 'Enter') {
+      evt.preventDefault();
+      const activeItem = cmdkFiltered[cmdkActiveIndex];
+      const activeLi = cmdkList.querySelectorAll('.cmdk-item')[cmdkActiveIndex];
+      const hintEl = activeLi ? activeLi.querySelector('.cmdk-item-hint') : null;
+      executeCmdkItem(activeItem, hintEl);
+    }
+  });
+
+  document.addEventListener('keydown', function (evt) {
+    if ((evt.metaKey || evt.ctrlKey) && evt.key.toLowerCase() === 'k') {
+      evt.preventDefault();
+      if (cmdkBackdrop.classList.contains('open')) {
+        closeCmdk();
+      } else {
+        openCmdk(document.activeElement);
+      }
+      return;
+    }
+    if (evt.key === 'Escape') {
+      if (cmdkBackdrop.classList.contains('open')) {
+        closeCmdk();
+      } else {
+        closeAllModals();
+      }
+    }
   });
 
   /* ------------------------------------------------------------------------

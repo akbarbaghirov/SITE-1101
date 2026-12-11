@@ -1,33 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
   <defs>
-    <pattern id="g4" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-opacity="0.07" stroke-width="1"/>
-    </pattern>
     <radialGradient id="uvbeam" cx="72%" cy="50%" r="42%">
-      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.42"/>
-      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect width="800" height="480" fill="#090D16"/>
-  <rect width="800" height="480" fill="url(#g4)"/>
+  <rect width="800" height="480" fill="#0D1321"/>
   <rect width="800" height="480" fill="url(#uvbeam)"/>
-  <!-- Tether -->
-  <path d="M 35 160 Q 105 185 165 235" fill="none" stroke="#10B981" stroke-width="3.5" stroke-dasharray="8 6"/>
-  <!-- ROV Chassis -->
-  <rect x="165" y="150" width="235" height="170" rx="18" fill="#111827" stroke="#06B6D4" stroke-width="3.5"/>
-  <!-- 3 Thrusters -->
-  <rect x="138" y="175" width="27" height="40" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-width="2.5"/>
-  <rect x="138" y="255" width="27" height="40" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-width="2.5"/>
-  <rect x="255" y="122" width="54" height="28" rx="6" fill="#0F172A" stroke="#10B981" stroke-width="2.5"/>
-  <!-- Pixhawk Core -->
-  <rect x="200" y="190" width="115" height="90" rx="10" fill="#0F172A" stroke="#06B6D4" stroke-width="2"/>
+  <path d="M 35 160 Q 105 185 165 235" fill="none" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="3.5" stroke-dasharray="8 6"/>
+  <rect x="165" y="150" width="235" height="170" rx="18" fill="#111827" stroke="#38BDF8" stroke-width="3"/>
+  <rect x="138" y="175" width="27" height="40" rx="6" fill="#162032" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="138" y="255" width="27" height="40" rx="6" fill="#162032" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="255" y="122" width="54" height="28" rx="6" fill="#162032" stroke="#38BDF8" stroke-width="2"/>
+  <rect x="200" y="190" width="115" height="90" rx="10" fill="#162032" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="2"/>
   <text x="257" y="242" fill="#F8FAFC" font-family="monospace" font-size="16" font-weight="700" text-anchor="middle">PIXHAWK</text>
-  <!-- UV-LED & Camera Dome -->
-  <rect x="342" y="178" width="52" height="46" rx="8" fill="#1E1B4B" stroke="#8B5CF6" stroke-width="2.5"/>
-  <circle cx="376" cy="264" r="22" fill="#0F172A" stroke="#06B6D4" stroke-width="2.5"/>
-  <circle cx="376" cy="264" r="9" fill="#06B6D4" fill-opacity="0.5"/>
-  <!-- UV Cone & Oil Spill Target -->
-  <polygon points="394,200 680,105 680,375 394,268" fill="#8B5CF6" fill-opacity="0.16" stroke="#8B5CF6" stroke-opacity="0.45" stroke-dasharray="8 6"/>
-  <path d="M 555 215 Q 605 170 660 210 Q 700 250 645 290 Q 585 315 545 270 Z" fill="#8B5CF6" fill-opacity="0.38" stroke="#10B981" stroke-width="3"/>
-  <rect x="528" y="165" width="176" height="155" rx="8" fill="none" stroke="#10B981" stroke-width="2" stroke-dasharray="6 5"/>
+  <rect x="342" y="178" width="52" height="46" rx="8" fill="#1E1B4B" stroke="#A78BFA" stroke-width="2.5"/>
+  <circle cx="376" cy="264" r="22" fill="#162032" stroke="#38BDF8" stroke-width="2.5"/>
+  <circle cx="376" cy="264" r="9" fill="#38BDF8" fill-opacity="0.45"/>
+  <polygon points="394,200 680,105 680,375 394,268" fill="#A78BFA" fill-opacity="0.14" stroke="#A78BFA" stroke-opacity="0.45" stroke-dasharray="8 6"/>
+  <path d="M 555 215 Q 605 170 660 210 Q 700 250 645 290 Q 585 315 545 270 Z" fill="#A78BFA" fill-opacity="0.34" stroke="#38BDF8" stroke-width="2.5"/>
+  <rect x="528" y="165" width="176" height="155" rx="10" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="6 5"/>
 </svg>

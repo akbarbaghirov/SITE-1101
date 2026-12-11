@@ -36,12 +36,16 @@
       <nav id="primary-nav" aria-label="Primary Navigation">
         <ul class="nav-links" id="nav-links">
           <li><a class="nav-link" href="./index.html">Home</a></li>
-          <li><a class="nav-link active" href="./about.html">About &amp; ROV Mission</a></li>
+          <li><a class="nav-link active" href="./about.html">About &amp; ROV Expedition</a></li>
           <li><a class="nav-link" href="./projects.html">Projects</a></li>
         </ul>
       </nav>
 
       <div class="nav-actions">
+        <button class="cmdk-trigger" type="button" data-open-cmdk aria-label="Open quick navigation command palette">
+          <span>Search</span>
+          <span class="cmdk-shortcut">&#8984;K</span>
+        </button>
         <a class="icon-btn" href="https://github.com/akbarbaghirov" target="_blank" rel="noopener noreferrer" aria-label="Akbar Baghirov GitHub Repository">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
@@ -59,23 +63,31 @@
   </header>
 
   <main id="main-content">
-    <!-- GAMIFIED INTERACTIVE ROV SONAR CONSOLE -->
+    <!-- GAMIFIED SIDE-SCROLLING ROV EXPEDITION -->
     <section id="rov-mission" class="section" style="padding-top: 40px; padding-bottom: 36px;">
       <div class="container">
         <div class="section-header" style="margin-bottom: 22px;">
           <div>
             <p class="section-kicker">Interactive Gamified Resume (+10% Bonus Centerpiece)</p>
-            <h1 class="section-title">Subsea ROV Sonar &amp; Telemetry Mission</h1>
+            <h1 class="section-title">Subsea ROV Expedition: Depth Descent (2022 &rarr; 2026)</h1>
           </div>
-          <span class="badge badge-violet">3-THRUSTER SURGE / PITCH / YAW SIM</span>
+          <span class="badge">100m &rarr; 1000m SEABED LOG</span>
         </div>
 
         <div class="mission-shell">
-          <!-- HUD Top Bar with Grader Fail-Safe -->
+          <!-- HUD Top Telemetry & Grader Controls -->
           <div class="hud-bar">
             <div class="hud-stats">
               <div class="hud-stat">
-                <span class="hud-stat-label">Telemetry XP</span>
+                <span class="hud-stat-label">Depth &amp; Era</span>
+                <span class="hud-stat-val" id="hud-depth-val">100m &middot; 2022</span>
+              </div>
+              <div class="hud-stat">
+                <span class="hud-stat-label">Landmarks</span>
+                <span class="hud-stat-val" id="hud-beacons-val">0 / 6</span>
+              </div>
+              <div class="hud-stat">
+                <span class="hud-stat-label">Expedition XP</span>
                 <div class="hud-xp-wrap">
                   <span class="hud-stat-val" id="hud-xp-val">0 / 900 XP</span>
                   <div class="hud-xp-track" aria-hidden="true">
@@ -83,76 +95,57 @@
                   </div>
                 </div>
               </div>
-              <div class="hud-stat">
-                <span class="hud-stat-label">Submerged Beacons</span>
-                <span class="hud-stat-val text-emerald" id="hud-beacons-val">0 / 6 LOCKED</span>
-              </div>
             </div>
 
             <div class="hud-actions">
-              <button class="btn btn-primary btn-sm" type="button" id="btn-ping-sonar">PING UV-LED SONAR</button>
-              <button class="btn btn-violet btn-sm" type="button" id="btn-unlock-all">UNLOCK ALL TELEMETRY / FULL DOSSIER VIEW</button>
+              <button class="btn btn-primary btn-sm btn-autopilot" type="button" id="btn-autopilot">Auto-Pilot Dive</button>
+              <button class="btn btn-ghost btn-sm" type="button" id="btn-unlock-all">Unlock Full Dossier</button>
+              <button class="btn btn-ghost btn-sm" type="button" id="btn-ping-sonar">Ping Sonar</button>
               <button class="btn btn-ghost btn-sm" type="button" id="btn-reset-mission">Reset</button>
             </div>
           </div>
 
-          <!-- Canvas + Hardware Rack -->
-          <div class="mission-grid">
-            <div class="sonar-stage">
-              <div class="sonar-canvas-wrap">
-                <canvas id="rov-canvas" tabindex="0" aria-label="Interactive Subsea ROV Sonar Scanner. Use WASD, Arrow Keys, or click to navigate and SPACE to emit sonar pulse."></canvas>
-                <div class="sonar-overlay-top">
-                  <span class="sonar-pill">SECTOR: CASPIAN_LAB_04</span>
-                  <span class="sonar-pill text-cyan" id="hud-coords">X:400 Y:250 // DEPTH:23.5m</span>
-                </div>
-              </div>
-
-              <div class="sonar-controls">
-                <span class="control-hint">
-                  Steer: <span class="kbd">W</span> <span class="kbd">A</span> <span class="kbd">S</span> <span class="kbd">D</span> / Click Grid &middot; Focus canvas for <span class="kbd">Arrows</span> &amp; <span class="kbd">SPACE</span>
-                </span>
-                <div class="touch-dpad" aria-label="Touch directional controls">
-                  <button class="dpad-btn" type="button" data-dpad="left" aria-label="Move ROV West">&larr;</button>
-                  <button class="dpad-btn" type="button" data-dpad="up" aria-label="Move ROV North">&uarr;</button>
-                  <button class="dpad-btn" type="button" data-dpad="down" aria-label="Move ROV South">&darr;</button>
-                  <button class="dpad-btn" type="button" data-dpad="right" aria-label="Move ROV East">&rarr;</button>
-                </div>
+          <!-- Panoramic Side-Scrolling Subsea Canvas -->
+          <div class="expedition-stage">
+            <div class="sonar-canvas-wrap">
+              <canvas id="rov-canvas" width="960" height="400" tabindex="0" aria-label="Interactive Side-Scrolling Subsea ROV Expedition. Use A/D or Left/Right Arrows to move horizontally, W/S or Up/Down to adjust depth, SPACE to ping UV-LED sonar, or click inside the ocean to steer."></canvas>
+              <div class="sonar-overlay-top">
+                <span class="sonar-pill">ROV EXPEDITION // 2022 &rarr; 2026</span>
+                <span class="sonar-pill" id="hud-coords">DEPTH: 100m // ERA: 2022</span>
               </div>
             </div>
 
-            <!-- Right HUD Sidebar: ROV Module Rack + Live Dossier Card -->
-            <aside class="hud-sidebar" aria-label="ROV Hardware Modules and Active Milestone Dossier">
-              <div>
-                <div class="module-rack-header">
-                  <span>ROV HARDWARE MODULES</span>
-                  <span class="text-muted">6 SLOTS</span>
-                </div>
-                <div class="module-rack">
-                  <div class="module-chip" data-module-chip="mod-rov"><span class="mod-led"></span>UV-LED Array</div>
-                  <div class="module-chip" data-module-chip="mod-vex"><span class="mod-led"></span>Pixhawk Core</div>
-                  <div class="module-chip" data-module-chip="mod-algo"><span class="mod-led"></span>STM32 Co-Proc</div>
-                  <div class="module-chip" data-module-chip="mod-saf"><span class="mod-led"></span>OpenCV Vision</div>
-                  <div class="module-chip" data-module-chip="mod-pcb"><span class="mod-led"></span>KiCad ESC</div>
-                  <div class="module-chip" data-module-chip="mod-area"><span class="mod-led"></span>AREA Ops Mod</div>
-                </div>
+            <div class="sonar-controls">
+              <span class="control-hint">
+                Move: <span class="kbd">A</span> <span class="kbd">D</span> / <span class="kbd">W</span> <span class="kbd">S</span> or Click Ocean &middot; Focus canvas for <span class="kbd">Arrows</span> &amp; <span class="kbd">SPACE</span>
+              </span>
+              <div class="touch-dpad" aria-label="Touch directional controls">
+                <button class="dpad-btn" type="button" data-dpad="left" aria-label="Steer ROV Left">&larr;</button>
+                <button class="dpad-btn" type="button" data-dpad="up" aria-label="Ascend ROV">&uarr;</button>
+                <button class="dpad-btn" type="button" data-dpad="down" aria-label="Descend ROV">&darr;</button>
+                <button class="dpad-btn" type="button" data-dpad="right" aria-label="Steer ROV Right">&rarr;</button>
               </div>
+            </div>
+          </div>
 
-              <div class="active-beacon-panel" id="active-beacon-panel" aria-live="polite">
-                <span class="mono text-cyan" id="active-beacon-code" style="font-size:0.72rem;">AWAITING SONAR LOCK // 0 OF 6 BEACONS SCANNED</span>
-                <h3 id="active-beacon-title">Pilot ROV &amp; Emit UV-LED Sonar Pulse</h3>
-                <p id="active-beacon-desc">
-                  Steer with WASD / Arrow Keys or click anywhere in the subsea grid. Trigger SPACE or PING UV-LED SONAR near glowing markers to install hardware modules and unlock career dossiers.
-                </p>
-                <span class="mono text-emerald" id="active-beacon-meta" style="font-size:0.73rem; margin-top:auto;">
-                  TIP: Use "UNLOCK ALL TELEMETRY" above for instant full-dossier grading.
-                </span>
-              </div>
-            </aside>
+          <!-- Clickable Depth Waypoints -->
+          <div class="waypoint-bar" id="waypoint-bar" aria-label="Expedition depth waypoints"></div>
+
+          <!-- Active Landmark Readout Bar -->
+          <div class="expedition-readout" id="active-beacon-panel" aria-live="polite">
+            <span class="mono text-cyan" id="active-beacon-code" style="font-size:0.74rem;">EXPEDITION READY // 2022 &rarr; 2026</span>
+            <h3 id="active-beacon-title">Pilot the ROV Across the Seabed</h3>
+            <p id="active-beacon-desc">
+              Use A/D or Left/Right Arrows to cruise from 100m (2022) to 1000m (2026), W/S to adjust depth, SPACE to ping UV-LED sonar, or press Auto-Pilot Dive for a guided tour.
+            </p>
+            <span class="mono text-muted" id="active-beacon-meta" style="font-size:0.74rem;">
+              Click any depth pill above or anywhere inside the ocean to navigate.
+            </span>
           </div>
         </div>
 
         <!-- 6 Unlocked Milestone Cards Log -->
-        <div class="beacon-cards-grid" id="beacon-cards-grid" aria-label="Telemetry Beacon Dossiers"></div>
+        <div class="beacon-cards-grid" id="beacon-cards-grid" aria-label="Expedition Milestone Dossiers"></div>
       </div>
     </section>
 
@@ -169,7 +162,7 @@
 
         <div class="grid-2">
           <!-- Education -->
-          <div class="card card-hud-corners">
+          <div class="card">
             <h3 style="margin-bottom: 18px; font-size: 1.25rem;">Education</h3>
             <div class="timeline">
               <div class="timeline-item">
@@ -190,7 +183,7 @@
           </div>
 
           <!-- Experience, Mentorship & Volunteering -->
-          <div class="card card-hud-corners">
+          <div class="card">
             <h3 style="margin-bottom: 18px; font-size: 1.25rem;">Experience, Mentorship &amp; Volunteering</h3>
             <div class="timeline">
               <div class="timeline-item">
@@ -269,8 +262,8 @@
         </div>
 
         <div class="grid-3">
-          <div class="card skill-matrix-card card-hud-corners">
-            <h3><span class="text-cyan mono">[01]</span> Programming &amp; AI</h3>
+          <div class="card skill-matrix-card">
+            <h3><span class="text-muted mono">[01]</span> Programming &amp; AI</h3>
             <div class="tag-list" style="gap: 10px;">
               <span class="tech-tag">C / C++20</span>
               <span class="tech-tag">Python</span>
@@ -281,8 +274,8 @@
             </div>
           </div>
 
-          <div class="card skill-matrix-card card-hud-corners">
-            <h3><span class="text-violet mono">[02]</span> Embedded, Robotics &amp; RF</h3>
+          <div class="card skill-matrix-card">
+            <h3><span class="text-muted mono">[02]</span> Embedded, Robotics &amp; RF</h3>
             <div class="tag-list" style="gap: 10px;">
               <span class="tech-tag">STM32F103C8T6 (Register-Level)</span>
               <span class="tech-tag">ESP32 / ESP8266</span>
@@ -293,8 +286,8 @@
             </div>
           </div>
 
-          <div class="card skill-matrix-card card-hud-corners">
-            <h3><span class="text-emerald mono">[03]</span> PCB Design, CAD &amp; Systems</h3>
+          <div class="card skill-matrix-card">
+            <h3><span class="text-muted mono">[03]</span> PCB Design, CAD &amp; Systems</h3>
             <div class="tag-list" style="gap: 10px;">
               <span class="tech-tag">KiCad 9 (Multi-Layer PCBs)</span>
               <span class="tech-tag">20A 3-Phase Brushless ESC</span>
