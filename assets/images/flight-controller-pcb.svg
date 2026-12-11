@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
-  <rect width="800" height="480" fill="#0D1321"/>
-  <rect x="115" y="100" width="330" height="280" rx="16" fill="#111827" stroke="#FFFFFF" stroke-opacity="0.20" stroke-width="2.5"/>
-  <path d="M 155 170 L 210 170 L 235 195 M 155 215 L 235 215 M 335 215 L 405 215 M 335 255 L 395 255 L 395 315" fill="none" stroke="#38BDF8" stroke-width="2.5"/>
-  <path d="M 280 285 L 280 335 L 185 335" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2.5"/>
-  <rect x="230" y="185" width="110" height="110" rx="10" fill="#162032" stroke="#38BDF8" stroke-width="2.5"/>
-  <text x="285" y="246" fill="#F8FAFC" font-family="monospace" font-size="16" font-weight="700" text-anchor="middle">STM32</text>
-  <g fill="#94A3B8">
-    <circle cx="142" cy="155" r="5"/><circle cx="142" cy="185" r="5"/><circle cx="142" cy="215" r="5"/><circle cx="142" cy="245" r="5"/>
-    <circle cx="418" cy="155" r="5"/><circle cx="418" cy="185" r="5"/><circle cx="418" cy="215" r="5"/><circle cx="418" cy="245" r="5"/>
+  <rect width="800" height="480" fill="#F1F5F9"/>
+  <rect x="100" y="96" width="350" height="290" rx="20" fill="#FFFFFF" stroke="#0F172A" stroke-width="3.5"/>
+  <path d="M 150 170 L 210 170 L 236 196 M 150 216 L 236 216 M 338 216 L 408 216 M 338 256 L 396 256 L 396 330" fill="none" stroke="#0284C7" stroke-width="3.5"/>
+  <path d="M 282 288 L 282 340 L 180 340" fill="none" stroke="#0D9488" stroke-width="3.5"/>
+  <rect x="230" y="184" width="112" height="112" rx="12" fill="#F0F9FF" stroke="#0284C7" stroke-width="3.5"/>
+  <text x="286" y="248" fill="#0F172A" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle">STM32</text>
+  <g fill="#CBD5E1" stroke="#94A3B8" stroke-width="2">
+    <circle cx="132" cy="150" r="7"/><circle cx="132" cy="184" r="7"/><circle cx="132" cy="218" r="7"/><circle cx="132" cy="252" r="7"/>
+    <circle cx="418" cy="150" r="7"/><circle cx="418" cy="184" r="7"/><circle cx="418" cy="218" r="7"/><circle cx="418" cy="252" r="7"/>
   </g>
-  <rect x="495" y="120" width="215" height="240" rx="14" fill="#111827" stroke="#38BDF8" stroke-width="2.5"/>
-  <text x="602" y="165" fill="#38BDF8" font-family="monospace" font-size="18" font-weight="700" text-anchor="middle">KICAD 9</text>
-  <rect x="520" y="195" width="46" height="80" rx="6" fill="#162032" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
-  <rect x="579" y="195" width="46" height="80" rx="6" fill="#162032" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
-  <rect x="638" y="195" width="46" height="80" rx="6" fill="#162032" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
-  <text x="602" y="320" fill="#F8FAFC" font-family="monospace" font-size="16" font-weight="700" text-anchor="middle">MAVLINK</text>
+  <rect x="500" y="120" width="212" height="242" rx="20" fill="#FFFFFF" stroke="#0284C7" stroke-width="3.5"/>
+  <text x="606" y="168" fill="#0284C7" font-family="sans-serif" font-size="20" font-weight="800" text-anchor="middle">KICAD 9</text>
+  <rect x="526" y="198" width="46" height="82" rx="8" fill="#F1F5F9" stroke="#0F172A" stroke-width="2.5"/>
+  <rect x="583" y="198" width="46" height="82" rx="8" fill="#F1F5F9" stroke="#0F172A" stroke-width="2.5"/>
+  <rect x="640" y="198" width="46" height="82" rx="8" fill="#F1F5F9" stroke="#0F172A" stroke-width="2.5"/>
+  <text x="606" y="326" fill="#0D9488" font-family="sans-serif" font-size="17" font-weight="700" text-anchor="middle">MAVLINK</text>
 </svg>

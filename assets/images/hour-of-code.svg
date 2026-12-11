@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
-  <rect width="800" height="480" fill="#0D1321"/>
-  <rect x="115" y="95" width="210" height="62" rx="31" fill="#111827" stroke="#38BDF8" stroke-width="2.5"/>
-  <text x="220" y="133" fill="#F8FAFC" font-family="monospace" font-size="18" font-weight="700" text-anchor="middle">START</text>
-  <line x1="220" y1="157" x2="220" y2="205" stroke="#38BDF8" stroke-width="3"/>
-  <rect x="105" y="205" width="230" height="68" rx="12" fill="#162032" stroke="#FFFFFF" stroke-opacity="0.20" stroke-width="2.5"/>
-  <text x="220" y="246" fill="#F8FAFC" font-family="monospace" font-size="18" font-weight="700" text-anchor="middle">LOOP</text>
-  <line x1="220" y1="273" x2="220" y2="318" stroke="#38BDF8" stroke-width="3"/>
-  <polygon points="220,318 320,368 220,418 120,368" fill="#111827" stroke="#38BDF8" stroke-width="2.5"/>
-  <text x="220" y="375" fill="#38BDF8" font-family="monospace" font-size="17" font-weight="700" text-anchor="middle">CHECK</text>
-  <path d="M 320 368 L 385 368 L 385 239 L 335 239" fill="none" stroke="#FFFFFF" stroke-opacity="0.26" stroke-width="3" stroke-dasharray="8 6"/>
-  <circle cx="575" cy="155" r="34" fill="#111827" stroke="#38BDF8" stroke-width="2.5"/>
-  <line x1="575" y1="189" x2="480" y2="305" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2.5"/>
-  <line x1="575" y1="189" x2="575" y2="305" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2.5"/>
-  <line x1="575" y1="189" x2="670" y2="305" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2.5"/>
-  <circle cx="480" cy="330" r="26" fill="#162032" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2.5"/>
-  <circle cx="575" cy="330" r="26" fill="#162032" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2.5"/>
-  <circle cx="670" cy="330" r="26" fill="#162032" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2.5"/>
-  <text x="575" y="162" fill="#38BDF8" font-family="monospace" font-size="17" font-weight="700" text-anchor="middle">&lt;/&gt;</text>
+  <rect width="800" height="480" fill="#F1F5F9"/>
+  <rect x="115" y="90" width="210" height="62" rx="31" fill="#FFFFFF" stroke="#0284C7" stroke-width="3.5"/>
+  <text x="220" y="128" fill="#0F172A" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="middle">START</text>
+  <line x1="220" y1="152" x2="220" y2="204" stroke="#0F172A" stroke-width="3.5"/>
+  <rect x="105" y="204" width="230" height="68" rx="14" fill="#F0F9FF" stroke="#0284C7" stroke-width="3.5"/>
+  <text x="220" y="246" fill="#0F172A" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="middle">LOOP</text>
+  <line x1="220" y1="272" x2="220" y2="320" stroke="#0F172A" stroke-width="3.5"/>
+  <polygon points="220,320 322,370 220,420 118,370" fill="#FFFFFF" stroke="#0D9488" stroke-width="3.5"/>
+  <text x="220" y="377" fill="#0D9488" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="middle">CHECK</text>
+  <path d="M 322 370 L 388 370 L 388 238 L 335 238" fill="none" stroke="#94A3B8" stroke-width="3.5" stroke-dasharray="9 7"/>
+  <circle cx="575" cy="150" r="38" fill="#FFFFFF" stroke="#0284C7" stroke-width="3.5"/>
+  <text x="575" y="158" fill="#0284C7" font-family="monospace" font-size="22" font-weight="700" text-anchor="middle">&lt;/&gt;</text>
+  <line x1="575" y1="188" x2="480" y2="300" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="575" y1="188" x2="575" y2="300" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="575" y1="188" x2="670" y2="300" stroke="#94A3B8" stroke-width="3"/>
+  <circle cx="480" cy="330" r="30" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/>
+  <circle cx="575" cy="330" r="30" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/>
+  <circle cx="670" cy="330" r="30" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/>
 </svg>

@@ -1,46 +1,48 @@
 /* ==========================================================================
-   SUBSEA ROV EXPEDITION: DEPTH DESCENT (2022 -> 2026)
-   about.html — Panoramic Side-Scrolling Underwater Expedition HUD
+   SUBSEA ROV EXPEDITION — LIGHT-MODE MARINE TELEMETRY CONSOLE
+   about.html — bright shell with a deep-ocean canvas porthole
    ========================================================================== */
 
 .mission-shell {
-  background: rgba(24, 24, 27, 0.72);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 16px;
-  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.09), 0 18px 44px -14px rgba(0, 0, 0, 0.7);
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.05), 0 1px 3px rgba(15, 23, 42, 0.03);
   overflow: hidden;
 }
 
-/* HUD Top Telemetry Bar */
+/* HUD Bar */
 .hud-bar {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  padding: 16px 22px;
-  background: rgba(24, 24, 27, 0.55);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 18px 22px;
+  background: #FFFFFF;
+  border-bottom: 1px solid #E2E8F0;
 }
 
 .hud-stats {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 24px;
+  gap: 12px;
 }
 
 .hud-stat {
   display: flex;
   flex-direction: column;
-  gap: 3px;
+  gap: 2px;
+  padding: 8px 14px;
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
 }
 
 .hud-stat-label {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.64rem;
   color: #64748B;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -48,9 +50,9 @@
 
 .hud-stat-val {
   font-family: var(--font-mono);
-  font-size: 0.94rem;
-  font-weight: 600;
-  color: #F8FAFC;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: #0F172A;
 }
 
 .hud-xp-wrap {
@@ -60,17 +62,18 @@
 }
 
 .hud-xp-track {
-  width: 112px;
+  width: 96px;
   height: 6px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.06);
+  background: #E2E8F0;
   overflow: hidden;
 }
 
 .hud-xp-fill {
   height: 100%;
   width: 0%;
-  background: linear-gradient(90deg, #38BDF8, #2DD4BF);
+  background: #0284C7;
+  border-radius: 999px;
   transition: width 0.35s ease;
 }
 
@@ -82,15 +85,15 @@
 }
 
 .btn-autopilot.active {
-  background: rgba(56, 189, 248, 0.16);
-  border-color: #38BDF8;
-  color: #38BDF8;
+  background: #0369A1;
+  border-color: #0369A1;
+  color: #FFFFFF;
 }
 
-/* Full-Width Panoramic Expedition Stage */
+/* Ocean Viewport */
 .expedition-stage {
-  position: relative;
-  background: #060B14;
+  background: #FFFFFF;
+  padding: 18px 22px 0;
 }
 
 .sonar-canvas-wrap {
@@ -98,6 +101,10 @@
   width: 100%;
   aspect-ratio: 960 / 400;
   overflow: hidden;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #0C2D4D, #06182C);
+  border: 1px solid rgba(15, 23, 42, 0.35);
+  box-shadow: inset 0 0 0 1px rgba(125, 211, 252, 0.12), inset 0 8px 24px rgba(0, 0, 0, 0.25);
 }
 
 #rov-canvas {
@@ -108,53 +115,58 @@
   outline: none;
 }
 
+#rov-canvas:focus-visible {
+  outline: 2px solid #38BDF8;
+  outline-offset: -2px;
+}
+
 .sonar-overlay-top {
   position: absolute;
   top: 12px;
-  left: 16px;
-  right: 16px;
+  left: 14px;
+  right: 14px;
   display: flex;
   justify-content: space-between;
   align-items: center;
   pointer-events: none;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  color: #94A3B8;
+  font-size: 0.7rem;
+  color: #CBD5E1;
 }
 
 .sonar-pill {
-  background: rgba(11, 15, 25, 0.82);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(6, 24, 44, 0.72);
+  border: 1px solid rgba(186, 230, 253, 0.2);
   padding: 4px 10px;
-  border-radius: 6px;
+  border-radius: 999px;
 }
 
-/* Controls Strip Below Canvas */
+/* Controls */
 .sonar-controls {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 12px 22px;
-  background: rgba(9, 9, 11, 0.65);
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 14px 22px 16px;
+  background: #FFFFFF;
 }
 
 .control-hint {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  color: #94A3B8;
+  font-size: 0.8rem;
+  color: #64748B;
 }
 
 .kbd {
   display: inline-block;
-  padding: 2px 6px;
-  border-radius: 4px;
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.10);
-  color: #F8FAFC;
-  font-size: 0.72rem;
+  padding: 1px 7px;
+  border-radius: 6px;
+  background: #F1F5F9;
+  border: 1px solid #CBD5E1;
+  border-bottom-width: 2px;
+  color: #0F172A;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
 }
 
 .touch-dpad {
@@ -164,68 +176,71 @@
 }
 
 .dpad-btn {
-  width: 32px;
-  height: 32px;
-  border-radius: 6px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.10);
-  color: #F8FAFC;
-  font-family: var(--font-mono);
-  font-size: 0.84rem;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  color: #0F172A;
+  font-size: 0.9rem;
   display: grid;
   place-items: center;
-  transition: var(--transition);
+  transition: background 0.2s ease, border-color 0.2s ease;
 }
 
 .dpad-btn:hover,
 .dpad-btn:active {
-  border-color: #38BDF8;
-  color: #38BDF8;
+  background: #E0F2FE;
+  border-color: #0284C7;
+  color: #0369A1;
 }
 
-/* Depth Waypoints & Active Milestone Readout Bar */
+/* Waypoints */
 .waypoint-bar {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
   padding: 14px 22px;
-  background: rgba(24, 24, 27, 0.45);
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  background: #FFFFFF;
+  border-top: 1px solid #E2E8F0;
 }
 
 .waypoint-pill {
-  padding: 6px 12px;
+  padding: 6px 13px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #F1F5F9;
+  border: 1px solid #E2E8F0;
   font-family: var(--font-mono);
-  font-size: 0.74rem;
-  color: #94A3B8;
-  transition: var(--transition);
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: #475569;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
 
 .waypoint-pill:hover {
-  border-color: rgba(255, 255, 255, 0.22);
-  color: #F8FAFC;
+  background: #E2E8F0;
+  color: #0F172A;
 }
 
 .waypoint-pill.unlocked {
-  color: #CBD5E1;
-  border-color: rgba(255, 255, 255, 0.16);
+  background: #FFFFFF;
+  color: #0F172A;
+  border-color: #BAE6FD;
 }
 
 .waypoint-pill.active {
-  background: rgba(56, 189, 248, 0.14);
-  border-color: #38BDF8;
-  color: #38BDF8;
+  background: #E0F2FE;
+  border-color: #0284C7;
+  color: #0369A1;
 }
 
+/* Active Readout */
 .expedition-readout,
 .active-beacon-panel {
-  padding: 22px 24px;
-  background: rgba(24, 24, 27, 0.55);
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-  border-left: 3px solid rgba(255, 255, 255, 0.12);
+  padding: 22px 26px;
+  background: #F8FAFC;
+  border-top: 1px solid #E2E8F0;
+  border-left: 4px solid #CBD5E1;
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -234,24 +249,24 @@
 
 .expedition-readout.unlocked,
 .active-beacon-panel.unlocked {
-  border-top-color: rgba(56, 189, 248, 0.25);
-  border-left: 3px solid #38BDF8;
-  background: linear-gradient(90deg, rgba(56, 189, 248, 0.08), rgba(24, 24, 27, 0.65) 45%);
+  border-left-color: #0284C7;
+  background: #F0F9FF;
 }
 
 .expedition-readout h3,
 .active-beacon-panel h3 {
-  font-size: 1.15rem;
+  font-size: 1.18rem;
+  color: #0F172A;
 }
 
 .expedition-readout p,
 .active-beacon-panel p {
-  font-size: 0.94rem;
-  color: #E4E4E7;
+  font-size: 0.95rem;
+  color: #475569;
   max-width: 82ch;
 }
 
-/* 6 Milestone Cards Grid */
+/* Milestone Cards */
 @keyframes beaconUnlock {
   from {
     opacity: 0.5;
@@ -268,27 +283,22 @@
   grid-template-columns: repeat(3, minmax(0, 1fr));
   align-items: start;
   gap: 24px;
-  margin-top: 28px;
+  margin-top: 32px;
 }
 
 .beacon-card {
   position: relative;
-  background: rgba(24, 24, 27, 0.68);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 14px;
-  padding: 22px;
-  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.28s ease, box-shadow 0.28s ease, opacity 0.28s ease;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  padding: 24px;
+  transition: transform 0.25s var(--ease), border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .beacon-card.locked {
   padding: 14px 18px;
-  opacity: 0.52;
-  background: rgba(24, 24, 27, 0.35);
-  backdrop-filter: none;
-  -webkit-backdrop-filter: none;
-  border: 1px dashed rgba(255, 255, 255, 0.10);
+  background: #F8FAFC;
+  border: 1px dashed #CBD5E1;
 }
 
 .beacon-card.locked .beacon-card-head {
@@ -298,7 +308,8 @@
 .beacon-card.locked h3 {
   font-size: 0.94rem;
   margin-bottom: 0;
-  color: #A1A1AA;
+  color: #64748B;
+  font-weight: 600;
 }
 
 .beacon-card.locked p {
@@ -307,21 +318,20 @@
 
 .beacon-card.unlocked {
   animation: beaconUnlock 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
-  padding: 22px;
-  opacity: 1;
-  background: rgba(24, 24, 27, 0.72);
-  border: 1px solid rgba(45, 212, 191, 0.35);
-  box-shadow: inset 0 1px 0 0 rgba(45, 212, 191, 0.25), 0 12px 30px -12px rgba(0, 0, 0, 0.6);
+  background: #FFFFFF;
+  border: 1px solid #7DD3FC;
+  border-left: 4px solid #0284C7;
+  box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.05), 0 1px 3px rgba(15, 23, 42, 0.03);
 }
 
 .beacon-card.unlocked:hover {
   transform: translateY(-3px);
-  border-color: rgba(56, 189, 248, 0.45);
+  box-shadow: 0 14px 30px -6px rgba(15, 23, 42, 0.08);
 }
 
 .beacon-card.selected {
-  border-color: #38BDF8;
-  box-shadow: inset 0 1px 0 0 rgba(56, 189, 248, 0.35), 0 14px 32px -10px rgba(56, 189, 248, 0.18);
+  border-color: #0284C7;
+  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.14), 0 4px 20px -2px rgba(15, 23, 42, 0.05);
 }
 
 .beacon-card-head {
@@ -333,14 +343,14 @@
 }
 
 .beacon-card h3 {
-  font-size: 1.04rem;
+  font-size: 1.05rem;
   margin-bottom: 8px;
 }
 
 .beacon-card p {
-  font-size: 0.88rem;
+  font-size: 0.9rem;
   line-height: 1.65;
-  color: #94A3B8;
+  color: #475569;
 }
 
 @media (max-width: 1024px) {
@@ -354,7 +364,14 @@
     grid-template-columns: 1fr;
   }
 
-  .hud-stats {
-    gap: 14px;
+  .expedition-stage {
+    padding: 14px 14px 0;
+  }
+
+  .hud-bar,
+  .sonar-controls,
+  .waypoint-bar {
+    padding-left: 14px;
+    padding-right: 14px;
   }
 }

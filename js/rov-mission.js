@@ -244,7 +244,7 @@
       const status = document.createElement('span');
       status.className = 'mono';
       status.style.fontSize = '0.7rem';
-      status.style.color = isUnlocked ? '#38BDF8' : '#64748B';
+      status.style.color = isUnlocked ? '#0284C7' : '#64748B';
       status.textContent = isUnlocked ? 'SCANNED' : 'UNDISCOVERED';
 
       head.appendChild(badge);
@@ -946,9 +946,8 @@
   function draw(now) {
     // Deep ocean depth gradient
     const sky = ctx.createLinearGradient(0, 0, 0, VIEW_H);
-    sky.addColorStop(0, '#091426');
-    sky.addColorStop(0.65, '#070E1B');
-    sky.addColorStop(1, '#04070E');
+    sky.addColorStop(0, '#0C2D4D');
+    sky.addColorStop(1, '#06182C');
     ctx.fillStyle = sky;
     ctx.fillRect(0, 0, VIEW_W, VIEW_H);
 
@@ -966,8 +965,8 @@
     }
 
     // Parallax mountain ridges
-    drawParallaxLayer(0.24, 248, 28, 14, '#0B1526');
-    drawParallaxLayer(0.52, 286, 22, 12, '#0D192D');
+    drawParallaxLayer(0.24, 248, 28, 14, '#0A2644');
+    drawParallaxLayer(0.52, 286, 22, 12, '#081E38');
 
     // Marine snow particulates
     for (let i = 0; i < snow.length; i++) {
@@ -980,8 +979,8 @@
     }
 
     // Foreground Seabed Terrain
-    ctx.fillStyle = '#0F1A2C';
-    ctx.strokeStyle = 'rgba(56, 189, 248, 0.25)';
+    ctx.fillStyle = '#071A30';
+    ctx.strokeStyle = 'rgba(56, 189, 248, 0.35)';
     ctx.lineWidth = 2;
     ctx.beginPath();
     ctx.moveTo(0, VIEW_H);

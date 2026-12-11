@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
-  <rect width="600" height="600" fill="#0B0F19"/>
-  <circle cx="300" cy="300" r="196" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="2" stroke-dasharray="10 10"/>
-  <circle cx="300" cy="300" r="148" fill="none" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="2"/>
-  <polygon points="300,176 408,238 408,362 300,424 192,362 192,238" fill="#111827" stroke="#38BDF8" stroke-width="3"/>
-  <rect x="160" y="268" width="22" height="64" rx="8" fill="#162032" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="2"/>
-  <rect x="418" y="268" width="22" height="64" rx="8" fill="#162032" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="2"/>
-  <path d="M 244 340 L 274 256 L 304 340 M 254 314 L 294 314" fill="none" stroke="#F8FAFC" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 322 256 L 322 340 L 352 340 A 21 21 0 0 0 352 298 L 322 298 M 322 256 L 348 256 A 21 21 0 0 1 348 298" fill="none" stroke="#38BDF8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="300" cy="204" r="6" fill="#38BDF8"/>
+  <rect width="600" height="600" fill="#F1F5F9"/>
+  <circle cx="300" cy="300" r="214" fill="none" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="10 10"/>
+  <circle cx="300" cy="300" r="162" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="3"/>
+  <polygon points="300,190 396,245 396,355 300,410 204,355 204,245" fill="#F0F9FF" stroke="#0284C7" stroke-width="4"/>
+  <rect x="166" y="274" width="24" height="52" rx="9" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/>
+  <rect x="410" y="274" width="24" height="52" rx="9" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/>
+  <path d="M 248 340 L 276 262 L 304 340 M 257 316 L 295 316" fill="none" stroke="#0F172A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 324 262 L 324 340 L 352 340 A 20 20 0 0 0 352 300 L 324 300 M 324 262 L 348 262 A 19 19 0 0 1 348 300" fill="none" stroke="#0284C7" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="300" cy="212" r="7" fill="#0D9488"/>
 </svg>

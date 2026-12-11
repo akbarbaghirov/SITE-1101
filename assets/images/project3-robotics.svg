@@ -1,14 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
-  <rect width="800" height="480" fill="#0D1321"/>
-  <rect x="85" y="150" width="165" height="90" rx="14" fill="#111827" stroke="#FFFFFF" stroke-opacity="0.20" stroke-width="2.5"/>
-  <text x="167" y="202" fill="#94A3B8" font-family="monospace" font-size="18" font-weight="700" text-anchor="middle">SENSORS</text>
-  <line x1="250" y1="195" x2="318" y2="195" stroke="#38BDF8" stroke-width="3"/>
-  <rect x="318" y="140" width="180" height="110" rx="14" fill="#162032" stroke="#38BDF8" stroke-width="2.5"/>
-  <text x="408" y="202" fill="#F8FAFC" font-family="monospace" font-size="18" font-weight="700" text-anchor="middle">CONTROL</text>
-  <line x1="498" y1="195" x2="565" y2="195" stroke="#38BDF8" stroke-width="3"/>
-  <rect x="565" y="150" width="165" height="90" rx="14" fill="#111827" stroke="#FFFFFF" stroke-opacity="0.20" stroke-width="2.5"/>
-  <text x="647" y="202" fill="#94A3B8" font-family="monospace" font-size="18" font-weight="700" text-anchor="middle">MOTORS</text>
-  <path d="M 647 240 L 647 340 L 167 340 L 167 240" fill="none" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="3" stroke-dasharray="10 8"/>
-  <rect x="318" y="318" width="180" height="44" rx="10" fill="#111827" stroke="#38BDF8" stroke-width="2"/>
-  <text x="408" y="346" fill="#38BDF8" font-family="monospace" font-size="16" font-weight="700" text-anchor="middle">FEEDBACK</text>
+  <rect width="800" height="480" fill="#F1F5F9"/>
+  <rect x="80" y="150" width="170" height="92" rx="16" fill="#FFFFFF" stroke="#0F172A" stroke-width="3.5"/>
+  <text x="165" y="204" fill="#0F172A" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="middle">SENSORS</text>
+  <line x1="250" y1="196" x2="318" y2="196" stroke="#0284C7" stroke-width="4"/>
+  <polygon points="318,182 340,196 318,210" fill="#0284C7"/>
+  <rect x="340" y="140" width="170" height="112" rx="16" fill="#F0F9FF" stroke="#0284C7" stroke-width="3.5"/>
+  <text x="425" y="203" fill="#0F172A" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="middle">CONTROL</text>
+  <line x1="510" y1="196" x2="560" y2="196" stroke="#0284C7" stroke-width="4"/>
+  <polygon points="552,182 574,196 552,210" fill="#0284C7"/>
+  <rect x="574" y="150" width="150" height="92" rx="16" fill="#FFFFFF" stroke="#0D9488" stroke-width="3.5"/>
+  <text x="649" y="204" fill="#0D9488" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="middle">MOTORS</text>
+  <path d="M 649 242 L 649 346 L 165 346 L 165 242" fill="none" stroke="#94A3B8" stroke-width="3.5" stroke-dasharray="10 8"/>
+  <rect x="340" y="326" width="170" height="40" rx="20" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2.5"/>
+  <text x="425" y="353" fill="#475569" font-family="sans-serif" font-size="16" font-weight="700" text-anchor="middle">FEEDBACK</text>
 </svg>

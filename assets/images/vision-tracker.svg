@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
-  <rect width="800" height="480" fill="#0D1321"/>
-  <rect x="80" y="125" width="175" height="100" rx="14" fill="#111827" stroke="#38BDF8" stroke-width="2.5"/>
-  <text x="167" y="182" fill="#38BDF8" font-family="monospace" font-size="18" font-weight="700" text-anchor="middle">MILK-V</text>
-  <line x1="255" y1="175" x2="312" y2="175" stroke="#38BDF8" stroke-width="3"/>
-  <rect x="312" y="125" width="175" height="100" rx="14" fill="#162032" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2.5"/>
-  <text x="400" y="182" fill="#F8FAFC" font-family="monospace" font-size="18" font-weight="700" text-anchor="middle">STM32</text>
-  <line x1="487" y1="175" x2="545" y2="175" stroke="#38BDF8" stroke-width="3"/>
-  <rect x="545" y="125" width="175" height="100" rx="14" fill="#111827" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2.5"/>
-  <text x="632" y="182" fill="#94A3B8" font-family="monospace" font-size="18" font-weight="700" text-anchor="middle">GIMBAL</text>
-  <rect x="80" y="275" width="640" height="86" rx="14" fill="#111827" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
-  <text x="400" y="325" fill="#F8FAFC" font-family="monospace" font-size="18" font-weight="700" text-anchor="middle">GROQ WHISPER // AI BOT</text>
+  <rect width="800" height="480" fill="#F1F5F9"/>
+  <rect x="76" y="120" width="180" height="104" rx="18" fill="#FFFFFF" stroke="#0284C7" stroke-width="3.5"/>
+  <text x="166" y="180" fill="#0284C7" font-family="sans-serif" font-size="21" font-weight="700" text-anchor="middle">MILK-V</text>
+  <line x1="256" y1="172" x2="312" y2="172" stroke="#0F172A" stroke-width="3.5"/>
+  <rect x="312" y="120" width="180" height="104" rx="18" fill="#F0F9FF" stroke="#0F172A" stroke-width="3.5"/>
+  <text x="402" y="180" fill="#0F172A" font-family="sans-serif" font-size="21" font-weight="700" text-anchor="middle">STM32</text>
+  <line x1="492" y1="172" x2="548" y2="172" stroke="#0F172A" stroke-width="3.5"/>
+  <rect x="548" y="120" width="180" height="104" rx="18" fill="#FFFFFF" stroke="#0D9488" stroke-width="3.5"/>
+  <text x="638" y="180" fill="#0D9488" font-family="sans-serif" font-size="21" font-weight="700" text-anchor="middle">GIMBAL</text>
+  <rect x="76" y="276" width="652" height="88" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+  <text x="402" y="328" fill="#0F172A" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="middle">WHISPER AI BOT</text>
 </svg>

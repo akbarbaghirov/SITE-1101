@@ -1,14 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
-  <rect width="800" height="480" fill="#0D1321"/>
-  <rect x="200" y="105" width="70" height="32" rx="8" fill="#162032" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
-  <rect x="425" y="105" width="70" height="32" rx="8" fill="#162032" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
-  <rect x="200" y="343" width="70" height="32" rx="8" fill="#162032" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
-  <rect x="425" y="343" width="70" height="32" rx="8" fill="#162032" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
-  <rect x="175" y="145" width="340" height="190" rx="16" fill="#111827" stroke="#38BDF8" stroke-width="3"/>
-  <rect x="205" y="175" width="125" height="130" rx="12" fill="#162032" stroke="#FFFFFF" stroke-opacity="0.20" stroke-width="2"/>
-  <text x="267" y="246" fill="#F8FAFC" font-family="monospace" font-size="18" font-weight="700" text-anchor="middle">ESP32</text>
-  <rect x="355" y="175" width="130" height="130" rx="12" fill="#162032" stroke="#38BDF8" stroke-width="2"/>
-  <text x="420" y="246" fill="#38BDF8" font-family="monospace" font-size="16" font-weight="700" text-anchor="middle">38kHz IR</text>
-  <circle cx="655" cy="240" r="30" fill="#111827" stroke="#38BDF8" stroke-width="2.5"/>
-  <path d="M 520 240 L 615 240" stroke="#38BDF8" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <rect width="800" height="480" fill="#F1F5F9"/>
+  <rect x="198" y="102" width="74" height="34" rx="10" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/>
+  <rect x="424" y="102" width="74" height="34" rx="10" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/>
+  <rect x="198" y="344" width="74" height="34" rx="10" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/>
+  <rect x="424" y="344" width="74" height="34" rx="10" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/>
+  <rect x="172" y="142" width="346" height="196" rx="20" fill="#FFFFFF" stroke="#0284C7" stroke-width="4"/>
+  <rect x="204" y="174" width="126" height="132" rx="14" fill="#F0F9FF" stroke="#0284C7" stroke-width="3"/>
+  <text x="267" y="246" fill="#0F172A" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="middle">ESP32</text>
+  <rect x="356" y="174" width="130" height="132" rx="14" fill="#F0FDFA" stroke="#0D9488" stroke-width="3"/>
+  <text x="421" y="246" fill="#0D9488" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle">38kHz IR</text>
+  <path d="M 520 240 L 612 240" stroke="#94A3B8" stroke-width="3.5" stroke-dasharray="9 7"/>
+  <circle cx="654" cy="240" r="32" fill="#FFFFFF" stroke="#0D9488" stroke-width="3.5"/>
+  <circle cx="654" cy="240" r="10" fill="#0D9488"/>
 </svg>

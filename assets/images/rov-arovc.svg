@@ -1,23 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
-  <defs>
-    <radialGradient id="uvbeam" cx="72%" cy="50%" r="42%">
-      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.34"/>
-      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <rect width="800" height="480" fill="#0D1321"/>
-  <rect width="800" height="480" fill="url(#uvbeam)"/>
-  <path d="M 35 160 Q 105 185 165 235" fill="none" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="3.5" stroke-dasharray="8 6"/>
-  <rect x="165" y="150" width="235" height="170" rx="18" fill="#111827" stroke="#38BDF8" stroke-width="3"/>
-  <rect x="138" y="175" width="27" height="40" rx="6" fill="#162032" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
-  <rect x="138" y="255" width="27" height="40" rx="6" fill="#162032" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
-  <rect x="255" y="122" width="54" height="28" rx="6" fill="#162032" stroke="#38BDF8" stroke-width="2"/>
-  <rect x="200" y="190" width="115" height="90" rx="10" fill="#162032" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="2"/>
-  <text x="257" y="242" fill="#F8FAFC" font-family="monospace" font-size="16" font-weight="700" text-anchor="middle">PIXHAWK</text>
-  <rect x="342" y="178" width="52" height="46" rx="8" fill="#1E1B4B" stroke="#A78BFA" stroke-width="2.5"/>
-  <circle cx="376" cy="264" r="22" fill="#162032" stroke="#38BDF8" stroke-width="2.5"/>
-  <circle cx="376" cy="264" r="9" fill="#38BDF8" fill-opacity="0.45"/>
-  <polygon points="394,200 680,105 680,375 394,268" fill="#A78BFA" fill-opacity="0.14" stroke="#A78BFA" stroke-opacity="0.45" stroke-dasharray="8 6"/>
-  <path d="M 555 215 Q 605 170 660 210 Q 700 250 645 290 Q 585 315 545 270 Z" fill="#A78BFA" fill-opacity="0.34" stroke="#38BDF8" stroke-width="2.5"/>
-  <rect x="528" y="165" width="176" height="155" rx="10" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="6 5"/>
+  <rect width="800" height="480" fill="#F1F5F9"/>
+  <polygon points="394,204 700,100 700,380 394,268" fill="#8B5CF6" fill-opacity="0.12" stroke="#8B5CF6" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="8 6"/>
+  <path d="M 36 150 Q 104 180 166 236" fill="none" stroke="#94A3B8" stroke-width="3.5" stroke-dasharray="8 6"/>
+  <rect x="166" y="150" width="236" height="170" rx="20" fill="#FFFFFF" stroke="#0284C7" stroke-width="4"/>
+  <rect x="136" y="176" width="30" height="40" rx="8" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/>
+  <rect x="136" y="256" width="30" height="40" rx="8" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/>
+  <rect x="256" y="118" width="56" height="32" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-width="3"/>
+  <rect x="200" y="190" width="116" height="92" rx="12" fill="#F0F9FF" stroke="#0284C7" stroke-width="3"/>
+  <text x="258" y="243" fill="#0F172A" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle">PIXHAWK</text>
+  <rect x="342" y="178" width="52" height="46" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="3"/>
+  <circle cx="376" cy="264" r="22" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/>
+  <circle cx="376" cy="264" r="8" fill="#0284C7"/>
+  <path d="M 548 218 Q 600 172 660 210 Q 704 252 646 292 Q 586 318 544 272 Z" fill="#8B5CF6" fill-opacity="0.35" stroke="#7C3AED" stroke-width="3"/>
+  <rect x="524" y="164" width="184" height="158" rx="12" fill="none" stroke="#0D9488" stroke-width="3" stroke-dasharray="7 6"/>
 </svg>
