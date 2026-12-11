@@ -4,11 +4,10 @@
    ========================================================================== */
 
 .mission-shell {
-  background: var(--bg-surface);
-  border: 1px solid var(--border-bright);
+  background: #111827;
+  border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: var(--radius-lg);
   overflow: hidden;
-  box-shadow: 0 24px 60px -18px rgba(6, 182, 212, 0.25);
 }
 
 /* HUD Top Telemetry Bar */
@@ -19,8 +18,8 @@
   justify-content: space-between;
   gap: 14px;
   padding: 14px 20px;
-  background: rgba(9, 13, 22, 0.92);
-  border-bottom: 1px solid var(--border-subtle);
+  background: #111827;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .hud-stats {
@@ -69,7 +68,7 @@
 .hud-xp-fill {
   height: 100%;
   width: 0%;
-  background: linear-gradient(90deg, var(--accent-cyan), var(--accent-violet), var(--accent-emerald));
+  background: #38BDF8;
   transition: width 0.35s ease;
 }
 
@@ -235,30 +234,28 @@
 
 .module-chip.installed {
   color: var(--text-primary);
-  border-color: rgba(16, 185, 129, 0.45);
-  background: rgba(16, 185, 129, 0.08);
+  border-color: rgba(56, 189, 248, 0.4);
+  background: rgba(56, 189, 248, 0.08);
 }
 
 .module-chip.installed .mod-led {
-  background: var(--accent-emerald);
-  box-shadow: 0 0 8px var(--accent-emerald);
+  background: #38BDF8;
 }
 
 /* Active Beacon Dossier Panel */
 .active-beacon-panel {
   flex: 1;
-  background: var(--bg-surface);
-  border: 1px solid var(--border-subtle);
+  background: #111827;
+  border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: var(--radius-md);
-  padding: 16px;
+  padding: 18px;
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
 
 .active-beacon-panel.unlocked {
-  border-color: var(--border-violet);
-  box-shadow: inset 0 0 24px rgba(139, 92, 246, 0.08);
+  border-color: rgba(56, 189, 248, 0.35);
 }
 
 .active-beacon-panel h3 {
@@ -280,10 +277,10 @@
 
 .beacon-card {
   position: relative;
-  background: var(--bg-surface);
-  border: 1px solid var(--border-subtle);
+  background: #111827;
+  border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: var(--radius-md);
-  padding: 18px;
+  padding: 20px;
   transition: var(--transition);
 }
 
@@ -293,13 +290,12 @@
 }
 
 .beacon-card.unlocked {
-  border-color: var(--border-bright);
-  background: linear-gradient(160deg, rgba(6, 182, 212, 0.07), rgba(17, 24, 39, 0.95));
+  border-color: rgba(255, 255, 255, 0.14);
+  background: #111827;
 }
 
 .beacon-card.selected {
-  border-color: var(--accent-violet);
-  box-shadow: 0 0 22px rgba(139, 92, 246, 0.22);
+  border-color: #38BDF8;
 }
 
 .beacon-card-head {
