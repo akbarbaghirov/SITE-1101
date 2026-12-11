@@ -1,45 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
   <defs>
-    <pattern id="g1" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1"/>
+    <pattern id="g1" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-opacity="0.07" stroke-width="1"/>
     </pattern>
   </defs>
   <rect width="800" height="480" fill="#090D16"/>
   <rect width="800" height="480" fill="url(#g1)"/>
-  <rect x="24" y="24" width="752" height="432" rx="10" fill="none" stroke="#06B6D4" stroke-opacity="0.3" stroke-width="1.5"/>
-  <text x="48" y="60" fill="#06B6D4" font-family="monospace" font-size="14" font-weight="700">SITE 1101 // PROJECT 01 — DIGITAL LOGIC &amp; HALF-ADDER ALU</text>
-  <!-- Inputs A, B -->
-  <circle cx="95" cy="150" r="18" fill="#111827" stroke="#10B981" stroke-width="2"/>
-  <text x="95" y="155" fill="#F8FAFC" font-family="monospace" font-size="15" text-anchor="middle">A</text>
-  <circle cx="95" cy="260" r="18" fill="#111827" stroke="#10B981" stroke-width="2"/>
-  <text x="95" y="265" fill="#F8FAFC" font-family="monospace" font-size="15" text-anchor="middle">B</text>
-  <!-- Wires -->
-  <path d="M 113 150 L 265 150 M 113 260 L 210 260 L 210 185 L 265 185" fill="none" stroke="#06B6D4" stroke-width="2.5"/>
-  <path d="M 165 150 L 165 290 L 265 290 M 210 260 L 210 325 L 265 325" fill="none" stroke="#8B5CF6" stroke-width="2.5"/>
-  <circle cx="165" cy="150" r="4" fill="#06B6D4"/>
-  <circle cx="210" cy="260" r="4" fill="#06B6D4"/>
+  <!-- Inputs -->
+  <circle cx="130" cy="170" r="22" fill="#111827" stroke="#10B981" stroke-width="3"/>
+  <text x="130" y="177" fill="#F8FAFC" font-family="monospace" font-size="20" font-weight="700" text-anchor="middle">A</text>
+  <circle cx="130" cy="310" r="22" fill="#111827" stroke="#10B981" stroke-width="3"/>
+  <text x="130" y="317" fill="#F8FAFC" font-family="monospace" font-size="20" font-weight="700" text-anchor="middle">B</text>
+  <!-- Signal buses -->
+  <path d="M 152 170 L 330 170 M 152 310 L 250 310 L 250 205 L 330 205" fill="none" stroke="#06B6D4" stroke-width="3.5"/>
+  <path d="M 205 170 L 205 295 L 330 295 M 250 310 L 250 345 L 330 345" fill="none" stroke="#8B5CF6" stroke-width="3.5"/>
+  <circle cx="205" cy="170" r="6" fill="#06B6D4"/>
+  <circle cx="250" cy="310" r="6" fill="#06B6D4"/>
   <!-- XOR Gate -->
-  <path d="M 255 130 Q 275 168 255 205" fill="none" stroke="#06B6D4" stroke-width="3"/>
-  <path d="M 268 130 Q 288 168 268 205 L 325 205 Q 370 168 325 130 Z" fill="#111827" stroke="#06B6D4" stroke-width="2.5"/>
-  <text x="308" y="173" fill="#F8FAFC" font-family="monospace" font-size="13" text-anchor="middle">XOR</text>
+  <path d="M 315 140 Q 340 188 315 236" fill="none" stroke="#06B6D4" stroke-width="4"/>
+  <path d="M 332 140 Q 357 188 332 236 L 410 236 Q 465 188 410 140 Z" fill="#111827" stroke="#06B6D4" stroke-width="3.5"/>
+  <text x="385" y="196" fill="#F8FAFC" font-family="monospace" font-size="20" font-weight="700" text-anchor="middle">XOR</text>
   <!-- AND Gate -->
-  <path d="M 268 270 L 320 270 A 38 38 0 0 1 320 346 L 268 346 Z" fill="#111827" stroke="#8B5CF6" stroke-width="2.5"/>
-  <text x="308" y="313" fill="#F8FAFC" font-family="monospace" font-size="13" text-anchor="middle">AND</text>
+  <path d="M 332 272 L 395 272 A 48 48 0 0 1 395 368 L 332 368 Z" fill="#111827" stroke="#8B5CF6" stroke-width="3.5"/>
+  <text x="382" y="328" fill="#F8FAFC" font-family="monospace" font-size="20" font-weight="700" text-anchor="middle">AND</text>
   <!-- Outputs -->
-  <path d="M 353 168 L 455 168" stroke="#10B981" stroke-width="2.5"/>
-  <path d="M 358 308 L 455 308" stroke="#10B981" stroke-width="2.5"/>
-  <rect x="455" y="148" width="90" height="40" rx="6" fill="#111827" stroke="#10B981" stroke-width="2"/>
-  <text x="500" y="173" fill="#10B981" font-family="monospace" font-size="13" text-anchor="middle">SUM (S)</text>
-  <rect x="455" y="288" width="90" height="40" rx="6" fill="#111827" stroke="#10B981" stroke-width="2"/>
-  <text x="500" y="313" fill="#10B981" font-family="monospace" font-size="13" text-anchor="middle">CARRY</text>
-  <!-- Truth Table -->
-  <rect x="580" y="110" width="168" height="230" rx="8" fill="#111827" stroke="#38BDF8" stroke-opacity="0.3"/>
-  <text x="664" y="140" fill="#06B6D4" font-family="monospace" font-size="12" text-anchor="middle">TRUTH TABLE</text>
-  <line x1="595" y1="152" x2="733" y2="152" stroke="#38BDF8" stroke-opacity="0.25"/>
-  <text x="664" y="176" fill="#94A3B8" font-family="monospace" font-size="12" text-anchor="middle">A  B | S  C</text>
-  <text x="664" y="206" fill="#F8FAFC" font-family="monospace" font-size="13" text-anchor="middle">0  0 | 0  0</text>
-  <text x="664" y="236" fill="#F8FAFC" font-family="monospace" font-size="13" text-anchor="middle">0  1 | 1  0</text>
-  <text x="664" y="266" fill="#F8FAFC" font-family="monospace" font-size="13" text-anchor="middle">1  0 | 1  0</text>
-  <text x="664" y="296" fill="#10B981" font-family="monospace" font-size="13" text-anchor="middle">1  1 | 0  1</text>
-  <text x="48" y="428" fill="#94A3B8" font-family="monospace" font-size="12">BOOLEAN ALGEBRA // GATE-LEVEL ARITHMETIC // HARDWARE ORGANIZATION</text>
+  <path d="M 438 188 L 560 188" stroke="#10B981" stroke-width="3.5"/>
+  <path d="M 443 320 L 560 320" stroke="#10B981" stroke-width="3.5"/>
+  <rect x="560" y="158" width="120" height="60" rx="10" fill="#111827" stroke="#10B981" stroke-width="3"/>
+  <text x="620" y="195" fill="#10B981" font-family="monospace" font-size="18" font-weight="700" text-anchor="middle">SUM</text>
+  <rect x="560" y="290" width="120" height="60" rx="10" fill="#111827" stroke="#10B981" stroke-width="3"/>
+  <text x="620" y="327" fill="#10B981" font-family="monospace" font-size="18" font-weight="700" text-anchor="middle">CARRY</text>
 </svg>

@@ -77,8 +77,8 @@
       xRatio: 0.52,
       yRatio: 0.78,
       summary:
-        'Register-level STM32F103C8T6 (Blue Pill), ESP32/ESP8266 custom MAVLink flight controllers, Milk-V Duo S vision tracking, KiCad 9 custom PCB design (dev boards & 20A 3-phase ESCs), OpenSCAD 3D printing, and Java Minecraft technical modding.',
-      highlights: 'STM32 Bare-Metal · KiCad 9 20A ESC · Milk-V Duo S · Java Modding'
+        'Bare-metal STM32F103C8T6 (Blue Pill) firmware, custom ESP8266 MAVLink flight controller & iBUS/PPM RF remote, active KiCad 9 PCB design (STM32+ESP32 dev board & 20A 3-phase ESC), Milk-V Duo S vision tracking, and Java Fabric/Create modding.',
+      highlights: 'STM32 Bare-Metal · ESP8266 MAVLink · KiCad 9 PCBs · Java Modding'
     },
     {
       id: 'b6',
@@ -225,9 +225,7 @@
     BEACONS.forEach(function (b) {
       const unlocked = unlockedSet.has(b.id);
       const chip = document.querySelector('[data-module-chip="' + b.moduleId + '"]');
-      const svgPart = document.getElementById(b.moduleId);
       if (chip) chip.classList.toggle('installed', unlocked);
-      if (svgPart) svgPart.classList.toggle('installed', unlocked);
     });
 
     renderBeaconCards();

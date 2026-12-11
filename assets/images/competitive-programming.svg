@@ -1,37 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
   <defs>
-    <pattern id="g9" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1"/>
+    <pattern id="g9" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-opacity="0.07" stroke-width="1"/>
     </pattern>
   </defs>
   <rect width="800" height="480" fill="#090D16"/>
   <rect width="800" height="480" fill="url(#g9)"/>
-  <rect x="24" y="24" width="752" height="432" rx="10" fill="none" stroke="#10B981" stroke-opacity="0.35" stroke-width="1.5"/>
-  <text x="48" y="60" fill="#10B981" font-family="monospace" font-size="14" font-weight="700">ALGORITHMS // C++ COMPETITIVE PROGRAMMING (RFO BRONZE &amp; ICPC ADA U 6)</text>
-  <!-- Segment Tree Diagram -->
-  <line x1="250" y1="145" x2="155" y2="215" stroke="#06B6D4" stroke-width="2"/>
-  <line x1="250" y1="145" x2="345" y2="215" stroke="#06B6D4" stroke-width="2"/>
-  <line x1="155" y1="215" x2="105" y2="290" stroke="#8B5CF6" stroke-width="2"/>
-  <line x1="155" y1="215" x2="205" y2="290" stroke="#8B5CF6" stroke-width="2"/>
-  <line x1="345" y1="215" x2="295" y2="290" stroke="#8B5CF6" stroke-width="2"/>
-  <line x1="345" y1="215" x2="395" y2="290" stroke="#8B5CF6" stroke-width="2"/>
-  <rect x="200" y="120" width="100" height="40" rx="6" fill="#111827" stroke="#10B981" stroke-width="2"/>
-  <text x="250" y="145" fill="#10B981" font-family="monospace" font-size="12" text-anchor="middle">[1..N] ROOT</text>
-  <rect x="112" y="195" width="86" height="36" rx="6" fill="#111827" stroke="#06B6D4" stroke-width="2"/>
-  <text x="155" y="217" fill="#F8FAFC" font-family="monospace" font-size="11" text-anchor="middle">[1..N/2]</text>
-  <rect x="302" y="195" width="86" height="36" rx="6" fill="#111827" stroke="#06B6D4" stroke-width="2"/>
-  <text x="345" y="217" fill="#F8FAFC" font-family="monospace" font-size="11" text-anchor="middle">[N/2+1..N]</text>
-  <circle cx="105" cy="300" r="18" fill="#0F172A" stroke="#8B5CF6" stroke-width="2"/>
-  <circle cx="205" cy="300" r="18" fill="#0F172A" stroke="#8B5CF6" stroke-width="2"/>
-  <circle cx="295" cy="300" r="18" fill="#0F172A" stroke="#8B5CF6" stroke-width="2"/>
-  <circle cx="395" cy="300" r="18" fill="#0F172A" stroke="#8B5CF6" stroke-width="2"/>
-  <!-- Telemetry Stats Card -->
-  <rect x="465" y="115" width="270" height="240" rx="8" fill="#111827" stroke="#38BDF8" stroke-opacity="0.35"/>
-  <text x="600" y="150" fill="#06B6D4" font-family="monospace" font-size="13" text-anchor="middle">TELEMETRY METRICS</text>
-  <text x="490" y="190" fill="#F8FAFC" font-family="monospace" font-size="13">CF PEAK : 1549 (SPEC)</text>
-  <text x="490" y="222" fill="#10B981" font-family="monospace" font-size="13">DIV. 2  : 93RD GLOBAL</text>
-  <text x="490" y="254" fill="#F8FAFC" font-family="monospace" font-size="13">RFO     : BRONZE MEDAL</text>
-  <text x="490" y="286" fill="#8B5CF6" font-family="monospace" font-size="13">ICPC    : ADA U 6 SEMI</text>
-  <text x="490" y="320" fill="#94A3B8" font-family="monospace" font-size="11">GRAPHS / DP / DATA STRUCTS</text>
-  <text x="48" y="428" fill="#94A3B8" font-family="monospace" font-size="12">O(N LOG N) QUERIES // AZERCELL CUP MENTORSHIP // C++20 STL</text>
+  <!-- Segment Tree -->
+  <line x1="255" y1="145" x2="155" y2="235" stroke="#06B6D4" stroke-width="3"/>
+  <line x1="255" y1="145" x2="355" y2="235" stroke="#06B6D4" stroke-width="3"/>
+  <line x1="155" y1="235" x2="105" y2="330" stroke="#8B5CF6" stroke-width="3"/>
+  <line x1="155" y1="235" x2="205" y2="330" stroke="#8B5CF6" stroke-width="3"/>
+  <line x1="355" y1="235" x2="305" y2="330" stroke="#8B5CF6" stroke-width="3"/>
+  <line x1="355" y1="235" x2="405" y2="330" stroke="#8B5CF6" stroke-width="3"/>
+  <rect x="195" y="115" width="120" height="52" rx="10" fill="#111827" stroke="#10B981" stroke-width="3"/>
+  <text x="255" y="147" fill="#10B981" font-family="monospace" font-size="16" font-weight="700" text-anchor="middle">O(log N)</text>
+  <circle cx="155" cy="235" r="24" fill="#111827" stroke="#06B6D4" stroke-width="3"/>
+  <circle cx="355" cy="235" r="24" fill="#111827" stroke="#06B6D4" stroke-width="3"/>
+  <circle cx="105" cy="330" r="20" fill="#0F172A" stroke="#8B5CF6" stroke-width="2.5"/>
+  <circle cx="205" cy="330" r="20" fill="#0F172A" stroke="#8B5CF6" stroke-width="2.5"/>
+  <circle cx="305" cy="330" r="20" fill="#0F172A" stroke="#8B5CF6" stroke-width="2.5"/>
+  <circle cx="405" cy="330" r="20" fill="#0F172A" stroke="#8B5CF6" stroke-width="2.5"/>
+  <!-- Rating Box -->
+  <rect x="475" y="125" width="245" height="225" rx="14" fill="#111827" stroke="#06B6D4" stroke-width="3"/>
+  <text x="597" y="195" fill="#F8FAFC" font-family="monospace" font-size="22" font-weight="700" text-anchor="middle">C++20</text>
+  <text x="597" y="242" fill="#10B981" font-family="monospace" font-size="20" font-weight="700" text-anchor="middle">CF 1549</text>
+  <text x="597" y="288" fill="#06B6D4" font-family="monospace" font-size="18" font-weight="700" text-anchor="middle">ADA U 6</text>
 </svg>

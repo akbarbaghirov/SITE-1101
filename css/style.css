@@ -416,7 +416,8 @@ h1, h2, h3, h4 {
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
-  padding: 24px;
+  padding: 28px;
+  line-height: 1.7;
   transition: var(--transition);
 }
 
@@ -659,7 +660,7 @@ h1, h2, h3, h4 {
 }
 
 .project-body {
-  padding: 20px 22px 22px;
+  padding: 24px 26px 26px;
   display: flex;
   flex-direction: column;
   flex: 1;
@@ -667,13 +668,14 @@ h1, h2, h3, h4 {
 
 .project-body h3 {
   font-size: 1.15rem;
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
 
 .project-body p {
-  font-size: 0.92rem;
+  font-size: 0.94rem;
+  line-height: 1.68;
   color: var(--text-muted);
-  margin-bottom: 16px;
+  margin-bottom: 18px;
   flex: 1;
 }
 

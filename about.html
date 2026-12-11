@@ -120,45 +120,14 @@
               </div>
             </div>
 
-            <!-- Right HUD Sidebar: ROV Module Schematic + Live Dossier Card -->
-            <aside class="hud-sidebar" aria-label="ROV Hardware Schematic and Active Milestone Dossier">
-              <div class="rov-schematic-box">
-                <div class="rov-schematic-title">
-                  <span>ROV HARDWARE BUS // MODULES</span>
+            <!-- Right HUD Sidebar: ROV Module Rack + Live Dossier Card -->
+            <aside class="hud-sidebar" aria-label="ROV Hardware Modules and Active Milestone Dossier">
+              <div>
+                <div class="module-rack-header">
+                  <span>ROV HARDWARE MODULES</span>
                   <span class="text-muted">6 SLOTS</span>
                 </div>
-
-                <!-- Live SVG Schematic of ROV Modules that light up on beacon lock -->
-                <svg class="rov-svg-hud" viewBox="0 0 360 118" aria-hidden="true">
-                  <rect x="75" y="22" width="210" height="74" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5"/>
-                  <g id="mod-vex" class="rov-mod-node">
-                    <rect x="90" y="34" width="56" height="22" rx="4" fill="#111827" stroke="#06B6D4" stroke-width="1.5"/>
-                    <text x="118" y="48" fill="#06B6D4" font-family="monospace" font-size="8" text-anchor="middle">PIXHAWK</text>
-                  </g>
-                  <g id="mod-algo" class="rov-mod-node">
-                    <rect x="152" y="34" width="56" height="22" rx="4" fill="#111827" stroke="#10B981" stroke-width="1.5"/>
-                    <text x="180" y="48" fill="#10B981" font-family="monospace" font-size="8" text-anchor="middle">STM32</text>
-                  </g>
-                  <g id="mod-saf" class="rov-mod-node">
-                    <rect x="214" y="34" width="56" height="22" rx="4" fill="#111827" stroke="#38BDF8" stroke-width="1.5"/>
-                    <text x="242" y="48" fill="#38BDF8" font-family="monospace" font-size="8" text-anchor="middle">OPENCV</text>
-                  </g>
-                  <g id="mod-rov" class="rov-mod-node">
-                    <rect x="285" y="40" width="38" height="38" rx="6" fill="#1E1B4B" stroke="#8B5CF6" stroke-width="1.5"/>
-                    <text x="304" y="62" fill="#C4B5FD" font-family="monospace" font-size="8" text-anchor="middle">UV-LED</text>
-                  </g>
-                  <g id="mod-pcb" class="rov-mod-node">
-                    <rect x="90" y="64" width="84" height="22" rx="4" fill="#111827" stroke="#8B5CF6" stroke-width="1.5"/>
-                    <text x="132" y="78" fill="#C4B5FD" font-family="monospace" font-size="8" text-anchor="middle">KICAD 20A ESC</text>
-                  </g>
-                  <g id="mod-area" class="rov-mod-node">
-                    <rect x="182" y="64" width="88" height="22" rx="4" fill="#111827" stroke="#10B981" stroke-width="1.5"/>
-                    <text x="226" y="78" fill="#10B981" font-family="monospace" font-size="8" text-anchor="middle">AREA OPS</text>
-                  </g>
-                  <path d="M 18 59 L 75 59" stroke="#10B981" stroke-width="2" stroke-dasharray="4 3"/>
-                </svg>
-
-                <div class="module-rack" style="margin-top: 10px;">
+                <div class="module-rack">
                   <div class="module-chip" data-module-chip="mod-rov"><span class="mod-led"></span>UV-LED Array</div>
                   <div class="module-chip" data-module-chip="mod-vex"><span class="mod-led"></span>Pixhawk Core</div>
                   <div class="module-chip" data-module-chip="mod-algo"><span class="mod-led"></span>STM32 Co-Proc</div>
@@ -274,7 +243,7 @@
             <span class="badge badge-emerald">2024–2026 // INFORMATICS</span>
             <h3 style="margin: 12px 0 8px; font-size: 1.08rem;">RFO Bronze &amp; Global Rankings</h3>
             <p class="text-muted" style="font-size: 0.9rem;">
-              Bronze Medal &amp; Finalist at Republic Subject Olympiads (RFO), 1549 peak Codeforces rating with a 93rd global Div. 2 placement, and ADA University ICPC Semi-Finalist team <code class="mono">ADA U 6</code>.
+              Bronze Medal &amp; Finalist at Republic Subject Olympiads (RFO), ~1549 Codeforces rating (93rd place in Div. 2), ADA ICPC Semi-Finalist team <code class="mono">ADA U 6</code>, and DevFest Baku 2026 Live Coding Top Finisher.
             </p>
           </article>
 
@@ -282,21 +251,9 @@
             <span class="badge badge-violet">2022–2025 // INTERNATIONAL &amp; SAF</span>
             <h3 style="margin: 12px 0 8px; font-size: 1.08rem;">VEX IQ World Stage (USA) &amp; SAF</h3>
             <p class="text-muted" style="font-size: 0.9rem;">
-              National 2nd Place &amp; Global Finalist representing Azerbaijan in the USA (2022); SAF 2025 1st Place (Steam'ool) &amp; DeepDive Best Team; SAF 2024 Best Engineering Solution; SAF 2023 Build Award; SAF 2022 Excellence Award.
+              National 2nd Place &amp; Global Finalist in the USA (2022); SAF 2025 1st Place (Steam'ool) &amp; DeepDive Best Team; SAF 2024 Best Engineering Solution; SAF 2023 Build Award; SAF 2022 Excellence Award; AKTA Cyber 2025 Graduate.
             </p>
           </article>
-        </div>
-
-        <div class="card" style="margin-top: 20px;">
-          <h3 style="font-size: 1.05rem; margin-bottom: 12px;">Additional Distinctions &amp; Verified Credentials</h3>
-          <div class="tag-list" style="margin-bottom: 0;">
-            <span class="tech-tag">DevFest Baku 2026 Live Coding Top Finisher</span>
-            <span class="tech-tag">ADA University AI &amp; Data Engineering Top Quiz Performer</span>
-            <span class="tech-tag">ADA AI Challenge 2025 Honor Award</span>
-            <span class="tech-tag">AKTA Cyber Summer School 2025 Graduate</span>
-            <span class="tech-tag">Hack Club Stasis &amp; Half Life Hardware Design</span>
-            <span class="tech-tag">IBM Data Science &amp; AI (Milli Proqram / 4Sİ Akademiyası)</span>
-          </div>
         </div>
       </div>
     </section>
@@ -314,51 +271,37 @@
         <div class="grid-3">
           <div class="card skill-matrix-card card-hud-corners">
             <h3><span class="text-cyan mono">[01]</span> Programming &amp; AI</h3>
-            <div class="tag-list">
-              <span class="tech-tag">C</span>
-              <span class="tech-tag">C++ (Competitive &amp; Embedded)</span>
+            <div class="tag-list" style="gap: 10px;">
+              <span class="tech-tag">C / C++20</span>
               <span class="tech-tag">Python</span>
-              <span class="tech-tag">OpenCV</span>
-              <span class="tech-tag">YOLO</span>
-              <span class="tech-tag">XGBoost</span>
-              <span class="tech-tag">CatBoost</span>
-              <span class="tech-tag">Flask</span>
-              <span class="tech-tag">Groq Whisper / AI APIs</span>
-              <span class="tech-tag">Java (Minecraft Modding)</span>
+              <span class="tech-tag">OpenCV &amp; YOLO</span>
+              <span class="tech-tag">XGBoost / CatBoost</span>
+              <span class="tech-tag">Java (Fabric Modding)</span>
               <span class="tech-tag">HTML5 / CSS3 / JS</span>
             </div>
           </div>
 
           <div class="card skill-matrix-card card-hud-corners">
             <h3><span class="text-violet mono">[02]</span> Embedded, Robotics &amp; RF</h3>
-            <div class="tag-list">
+            <div class="tag-list" style="gap: 10px;">
               <span class="tech-tag">STM32F103C8T6 (Register-Level)</span>
-              <span class="tech-tag">ST-Link V2</span>
               <span class="tech-tag">ESP32 / ESP8266</span>
               <span class="tech-tag">Milk-V Duo S (RISC-V + CSI)</span>
-              <span class="tech-tag">Pixhawk 2.4.8 / ArduSub</span>
-              <span class="tech-tag">MAVLink Protocol</span>
-              <span class="tech-tag">RF (iBUS / PPM)</span>
-              <span class="tech-tag">TB6612FNG / TB6600</span>
-              <span class="tech-tag">NEMA 17 &amp; MG996R</span>
-              <span class="tech-tag">HW-123 IMU</span>
-              <span class="tech-tag">38kHz IR Homing</span>
+              <span class="tech-tag">Pixhawk / ArduSub</span>
+              <span class="tech-tag">MAVLink &amp; iBUS/PPM RF</span>
+              <span class="tech-tag">TB6612FNG / TB6600 &amp; IMU</span>
             </div>
           </div>
 
           <div class="card skill-matrix-card card-hud-corners">
             <h3><span class="text-emerald mono">[03]</span> PCB Design, CAD &amp; Systems</h3>
-            <div class="tag-list">
+            <div class="tag-list" style="gap: 10px;">
               <span class="tech-tag">KiCad 9 (Multi-Layer PCBs)</span>
               <span class="tech-tag">20A 3-Phase Brushless ESC</span>
-              <span class="tech-tag">Custom Dev Boards</span>
               <span class="tech-tag">OpenSCAD (Parametric CAD)</span>
-              <span class="tech-tag">UltiMaker Cura</span>
-              <span class="tech-tag">Pronterface</span>
-              <span class="tech-tag">3D Printing</span>
-              <span class="tech-tag">Linux (Debian 12, Zsh, SSH)</span>
-              <span class="tech-tag">Git &amp; GitHub</span>
-              <span class="tech-tag">VS Code + PlatformIO</span>
+              <span class="tech-tag">UltiMaker Cura &amp; 3D Printing</span>
+              <span class="tech-tag">Linux (Debian 12, SSH)</span>
+              <span class="tech-tag">Git, GitHub &amp; PlatformIO</span>
             </div>
           </div>
         </div>
